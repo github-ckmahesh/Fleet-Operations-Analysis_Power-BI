@@ -1,0 +1,24 @@
+EmployeeID,EmployeeName,Role,Department,BaseHourlyUSD
+EMP001,Drew Iyer,Driver,Drivers,24.92
+EMP002,Taylor Patel,Driver,Drivers,27.96
+EMP003,Alex Gupta,Driver,Drivers,24.19
+EMP004,Cameron Iyer,Driver,Drivers,27.56
+EMP005,Avery Desai,Driver,Drivers,20.69
+EMP006,Taylor Desai,Driver,Drivers,19.15
+EMP007,Avery Gupta,Driver,Drivers,18.89
+EMP008,Riley Joshi,Driver,Drivers,24.07
+EMP009,Jordan Iyer,Driver,Drivers,21.35
+EMP010,Quinn Sharma,Driver,Drivers,20.64
+EMP011,Jamie Khan,Driver,Drivers,26.44
+EMP012,Casey Khan,Driver,Drivers,19.09
+EMP013,Casey Iyer,Driver,Drivers,19.35
+EMP014,Drew Joshi,Driver,Drivers,18.16
+EMP0015,Kabir Desai,Technician,Technicians,20.95
+EMP0016,Ishaan Singh,Technician,Technicians,29.98
+EMP0017,Rohan Bose,Technician,Technicians,32.87
+EMP0018,Vidya Mehta,Technician,Technicians,21.76
+EMP0019,Arjun Sharma,Technician,Technicians,30.96
+EMP0020,Priya Das,Technician,Technicians,24.89
+EMP0021,Manav Sharma,Technician,Technicians,22.31
+EMP0022,Kunal Desai,Technician,Technicians,20.95
+EMP0023,Aditi Khan,Technician,Technicians,33.69

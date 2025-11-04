@@ -1,0 +1,1201 @@
+Date,EmployeeID,Category,Merchant,AmountUSD,CallID
+2024-04-12,EMP004,Tools & Equipment,Parking Co.,627.83,
+2024-06-13,EMP002,Parts & Materials,Amazon,616.27,WO000325
+2024-01-08,EMP001,Tools & Equipment,Airline,1417.49,
+2024-06-21,EMP003,Tools & Equipment,Shell Service,256.88,WO000724
+2024-05-26,EMP004,Parts & Materials,NAPA Auto Parts,1208.39,
+2024-06-28,EMP003,Training,Interstate Batteries,535.58,
+2024-02-03,EMP011,Training,Interstate Batteries,634.55,
+2024-06-04,EMP003,Tolls & Parking,Premier Tools,1260.06,
+2024-01-29,EMP006,Parts & Materials,Airline,1389.24,
+2024-01-16,EMP008,Parts & Materials,Airline,1145.9,
+2024-06-12,EMP005,Parts & Materials,TruckPro,1259.42,
+2024-01-31,EMP006,Travel,Local Garage,1221.25,
+2024-01-04,EMP009,Vehicle Maintenance,Hotel,70.21,
+2024-02-02,EMP008,Office Supplies,Airline,996.32,WO000484
+2024-02-17,EMP003,Office Supplies,Hotel,729.32,
+2024-02-05,EMP006,Tools & Equipment,NAPA Auto Parts,1144.46,
+2024-06-26,EMP009,Parts & Materials,Shell Service,738.8,WO000704
+2024-03-22,EMP013,Tools & Equipment,TruckPro,900.42,
+2024-03-01,EMP001,Parts & Materials,Hotel,359.79,WO000309
+2024-06-16,EMP002,Vehicle Maintenance,Premier Tools,485.83,WO000009
+2024-06-09,EMP010,Vehicle Maintenance,Hotel,379.42,WO000267
+2024-03-24,EMP003,Parts & Materials,Hotel,477.62,
+2024-03-26,EMP003,Vehicle Maintenance,Hotel,1290.4,
+2024-01-10,EMP004,Training,Interstate Batteries,579.98,
+2024-05-22,EMP014,Tools & Equipment,Amazon,658.75,
+2024-04-02,EMP014,Parts & Materials,Amazon,1385.74,
+2024-06-24,EMP003,Parts & Materials,Interstate Batteries,348.62,
+2024-05-14,EMP007,Tools & Equipment,Amazon,787.19,
+2024-05-25,EMP008,Travel,Local Garage,1143.23,
+2024-04-19,EMP012,Parts & Materials,Airline,1414.28,
+2024-06-15,EMP003,Parts & Materials,TruckPro,276.61,WO000014
+2024-06-12,EMP008,Tools & Equipment,TruckPro,895.62,
+2024-03-03,EMP007,Tolls & Parking,Hotel,195.46,
+2024-05-16,EMP010,Vehicle Maintenance,Airline,1171.53,WO000671
+2024-02-16,EMP014,Training,Airline,1225.93,
+2024-02-14,EMP005,Tolls & Parking,Hotel,622.8,
+2024-03-02,EMP007,Parts & Materials,TruckPro,35.58,
+2024-04-23,EMP009,Tools & Equipment,TruckPro,288.86,WO000801
+2024-04-09,EMP007,Vehicle Maintenance,Airline,244.1,
+2024-04-15,EMP009,Tools & Equipment,Hotel,86.4,
+2024-02-19,EMP009,Parts & Materials,Airline,1089.02,
+2024-01-25,EMP010,Parts & Materials,Local Garage,902.89,
+2024-04-15,EMP005,Tolls & Parking,Hotel,378.72,
+2024-05-13,EMP009,Travel,Hotel,1345.88,
+2024-05-27,EMP005,Tools & Equipment,Hotel,1114.45,
+2024-05-07,EMP007,Travel,NAPA Auto Parts,254.24,
+2024-04-20,EMP014,Travel,Parking Co.,578.12,
+2024-05-01,EMP005,Parts & Materials,NAPA Auto Parts,895.6,
+2024-03-22,EMP009,Travel,Shell Service,1169.17,
+2024-05-27,EMP009,Travel,Shell Service,69.81,
+2024-01-31,EMP014,Vehicle Maintenance,NAPA Auto Parts,683.52,
+2024-06-12,EMP009,Office Supplies,Parking Co.,1413.46,
+2024-05-24,EMP014,Vehicle Maintenance,Local Garage,1334.57,
+2024-06-12,EMP011,Vehicle Maintenance,Interstate Batteries,94.08,
+2024-04-01,EMP004,Parts & Materials,TruckPro,892.61,WO000874
+2024-05-11,EMP003,Parts & Materials,Amazon,117.18,
+2024-06-11,EMP006,Travel,Airline,627.44,
+2024-03-13,EMP008,Travel,Shell Service,1015.25,WO000608
+2024-06-24,EMP009,Parts & Materials,Hotel,907.12,
+2024-01-14,EMP014,Training,Interstate Batteries,699.86,
+2024-03-19,EMP004,Travel,Premier Tools,552.37,WO000323
+2024-03-14,EMP012,Vehicle Maintenance,Hotel,366.85,WO000013
+2024-06-07,EMP004,Parts & Materials,Premier Tools,1048.74,
+2024-05-01,EMP005,Tolls & Parking,Premier Tools,964.51,
+2024-04-15,EMP001,Training,Airline,923.43,
+2024-05-31,EMP012,Tolls & Parking,Amazon,237.61,
+2024-02-10,EMP007,Vehicle Maintenance,Interstate Batteries,872.76,
+2024-04-22,EMP002,Travel,Local Garage,628.25,
+2024-01-28,EMP008,Parts & Materials,NAPA Auto Parts,573.38,
+2024-02-11,EMP004,Vehicle Maintenance,TruckPro,181.56,WO000126
+2024-02-09,EMP002,Parts & Materials,TruckPro,860.78,
+2024-02-03,EMP008,Training,Local Garage,1108.88,
+2024-04-03,EMP001,Travel,Interstate Batteries,799.39,
+2024-02-06,EMP011,Travel,Premier Tools,1300.73,
+2024-04-06,EMP006,Training,Airline,696.72,
+2024-06-27,EMP013,Training,Hotel,195.38,WO000075
+2024-02-22,EMP014,Parts & Materials,Parking Co.,500.81,
+2024-06-11,EMP005,Travel,Local Garage,1304.9,
+2024-01-26,EMP012,Vehicle Maintenance,NAPA Auto Parts,467.43,WO000383
+2024-06-24,EMP001,Office Supplies,Parking Co.,520.09,WO000228
+2024-01-08,EMP003,Travel,NAPA Auto Parts,533.84,
+2024-01-16,EMP008,Parts & Materials,NAPA Auto Parts,877.28,
+2024-01-01,EMP002,Parts & Materials,Airline,358.16,WO000527
+2024-02-06,EMP001,Office Supplies,Premier Tools,135.86,
+2024-01-31,EMP006,Tolls & Parking,Shell Service,312.52,
+2024-05-28,EMP009,Tolls & Parking,Local Garage,936.06,
+2024-02-18,EMP001,Training,Parking Co.,711.6,
+2024-03-31,EMP005,Vehicle Maintenance,TruckPro,870.73,
+2024-05-05,EMP008,Office Supplies,NAPA Auto Parts,208.52,
+2024-04-17,EMP013,Vehicle Maintenance,Premier Tools,1054.2,
+2024-01-01,EMP009,Vehicle Maintenance,Airline,1355.46,
+2024-01-06,EMP003,Tolls & Parking,NAPA Auto Parts,365.31,
+2024-01-21,EMP007,Training,Interstate Batteries,366.67,
+2024-04-12,EMP014,Training,NAPA Auto Parts,722.3,WO000023
+2024-03-12,EMP013,Tools & Equipment,NAPA Auto Parts,206.57,WO000042
+2024-05-11,EMP005,Office Supplies,Local Garage,1237.15,
+2024-01-12,EMP007,Parts & Materials,Hotel,95.18,
+2024-02-26,EMP006,Vehicle Maintenance,Premier Tools,477.27,
+2024-01-09,EMP002,Parts & Materials,Local Garage,640.52,
+2024-04-02,EMP003,Vehicle Maintenance,Airline,1143.12,
+2024-01-07,EMP007,Training,Interstate Batteries,609.91,
+2024-05-18,EMP007,Vehicle Maintenance,TruckPro,142.82,
+2024-02-01,EMP003,Office Supplies,Interstate Batteries,897.32,
+2024-06-08,EMP005,Tolls & Parking,Hotel,909.93,WO000548
+2024-02-11,EMP009,Vehicle Maintenance,Hotel,556.92,
+2024-06-05,EMP004,Tolls & Parking,Hotel,1363.01,
+2024-02-08,EMP007,Travel,Local Garage,1465.06,WO000201
+2024-05-03,EMP002,Tools & Equipment,Local Garage,1137.76,
+2024-05-08,EMP006,Parts & Materials,Hotel,677.87,
+2024-01-30,EMP005,Travel,NAPA Auto Parts,1124.53,
+2024-06-09,EMP009,Parts & Materials,Airline,702.37,
+2024-05-01,EMP003,Office Supplies,Amazon,159.7,
+2024-01-15,EMP007,Parts & Materials,TruckPro,308.29,WO000298
+2024-02-26,EMP012,Tolls & Parking,Local Garage,38.47,
+2024-01-28,EMP008,Travel,Hotel,1259.38,
+2024-05-10,EMP009,Tolls & Parking,Interstate Batteries,339.38,
+2024-06-24,EMP002,Travel,Amazon,1350.23,
+2024-02-27,EMP011,Parts & Materials,Shell Service,437.58,
+2024-05-01,EMP013,Parts & Materials,Hotel,1144.15,WO000750
+2024-02-14,EMP004,Vehicle Maintenance,Premier Tools,1104.3,
+2024-02-16,EMP001,Parts & Materials,TruckPro,120.06,
+2024-05-04,EMP005,Parts & Materials,Local Garage,1309.36,
+2024-04-27,EMP001,Parts & Materials,Hotel,1362.35,WO000688
+2024-04-27,EMP008,Parts & Materials,TruckPro,399.3,
+2024-02-27,EMP005,Vehicle Maintenance,Interstate Batteries,198.75,WO000236
+2024-05-01,EMP010,Office Supplies,NAPA Auto Parts,589.47,
+2024-06-29,EMP012,Office Supplies,TruckPro,820.3,
+2024-01-07,EMP007,Vehicle Maintenance,Shell Service,443.42,
+2024-06-24,EMP004,Tolls & Parking,Shell Service,1415.72,
+2024-03-12,EMP005,Parts & Materials,Parking Co.,1170.15,
+2024-02-16,EMP007,Travel,Amazon,458.32,
+2024-01-31,EMP005,Tools & Equipment,Interstate Batteries,881.2,
+2024-02-27,EMP010,Parts & Materials,Amazon,483.02,
+2024-01-28,EMP001,Vehicle Maintenance,Parking Co.,115.57,
+2024-06-25,EMP010,Tolls & Parking,Shell Service,692.84,
+2024-01-12,EMP005,Training,Premier Tools,480.74,
+2024-03-06,EMP003,Office Supplies,NAPA Auto Parts,420.31,WO000357
+2024-03-19,EMP009,Tolls & Parking,Local Garage,322.52,WO000013
+2024-03-06,EMP005,Tolls & Parking,Amazon,625.89,
+2024-02-05,EMP007,Parts & Materials,Interstate Batteries,748.04,
+2024-01-06,EMP006,Tolls & Parking,Interstate Batteries,165.08,
+2024-04-28,EMP006,Vehicle Maintenance,Interstate Batteries,310.6,
+2024-02-26,EMP012,Parts & Materials,TruckPro,570.04,WO000437
+2024-03-28,EMP007,Vehicle Maintenance,Amazon,1159.4,WO000507
+2024-04-21,EMP014,Vehicle Maintenance,NAPA Auto Parts,677.2,
+2024-04-17,EMP011,Vehicle Maintenance,Premier Tools,428.04,WO000793
+2024-03-23,EMP008,Travel,Shell Service,1173.75,
+2024-03-11,EMP004,Travel,TruckPro,1162.13,
+2024-04-12,EMP005,Office Supplies,Parking Co.,385,
+2024-01-20,EMP011,Parts & Materials,Airline,793.81,
+2024-03-18,EMP012,Vehicle Maintenance,Airline,787.63,
+2024-06-06,EMP008,Tools & Equipment,Interstate Batteries,146.17,
+2024-03-21,EMP002,Tools & Equipment,Parking Co.,841.74,
+2024-06-10,EMP001,Office Supplies,NAPA Auto Parts,1228.44,
+2024-03-07,EMP014,Tolls & Parking,Premier Tools,1090.82,
+2024-02-03,EMP008,Parts & Materials,Amazon,1411.1,
+2024-06-14,EMP005,Office Supplies,Hotel,219.28,
+2024-01-26,EMP001,Training,NAPA Auto Parts,941.59,
+2024-01-10,EMP004,Vehicle Maintenance,Parking Co.,624.4,
+2024-02-17,EMP013,Parts & Materials,Airline,554.24,
+2024-06-13,EMP009,Travel,Shell Service,347.32,WO000210
+2024-04-24,EMP002,Vehicle Maintenance,Airline,685.42,
+2024-04-15,EMP009,Office Supplies,Local Garage,246.85,
+2024-02-09,EMP012,Parts & Materials,NAPA Auto Parts,468.75,WO000203
+2024-06-06,EMP002,Travel,Amazon,1412.54,
+2024-01-17,EMP001,Tools & Equipment,Amazon,397.36,WO000757
+2024-06-03,EMP002,Tolls & Parking,Airline,351.31,WO000607
+2024-04-13,EMP001,Parts & Materials,Interstate Batteries,752.03,
+2024-04-21,EMP006,Travel,Shell Service,1199.81,WO000435
+2024-01-17,EMP002,Tools & Equipment,Local Garage,416.78,
+2024-02-10,EMP001,Travel,Amazon,539.34,WO000030
+2024-01-12,EMP012,Tolls & Parking,Local Garage,255.77,
+2024-05-13,EMP007,Parts & Materials,Shell Service,966.64,
+2024-04-18,EMP007,Tolls & Parking,Amazon,415.59,
+2024-06-25,EMP009,Tolls & Parking,Shell Service,408.97,
+2024-04-11,EMP006,Tools & Equipment,Hotel,1170.59,
+2024-02-07,EMP001,Training,NAPA Auto Parts,513.19,WO000271
+2024-04-25,EMP011,Parts & Materials,Interstate Batteries,448.9,WO000084
+2024-03-31,EMP001,Travel,TruckPro,312.3,
+2024-04-24,EMP005,Training,Shell Service,873.64,
+2024-06-17,EMP011,Training,Premier Tools,974.04,
+2024-01-26,EMP007,Vehicle Maintenance,Shell Service,546.23,
+2024-04-21,EMP011,Tools & Equipment,Parking Co.,1404.5,
+2024-05-17,EMP011,Vehicle Maintenance,Interstate Batteries,596.6,
+2024-06-24,EMP005,Tolls & Parking,Local Garage,584.73,WO000118
+2024-02-15,EMP002,Tools & Equipment,Local Garage,958.78,
+2024-02-05,EMP013,Parts & Materials,Shell Service,1359.15,
+2024-06-29,EMP009,Vehicle Maintenance,TruckPro,868.91,
+2024-04-14,EMP004,Tolls & Parking,Parking Co.,1473.45,WO000701
+2024-04-27,EMP003,Travel,TruckPro,129.66,WO000742
+2024-06-25,EMP004,Parts & Materials,NAPA Auto Parts,765.78,WO000779
+2024-05-30,EMP009,Tolls & Parking,Shell Service,137.97,
+2024-01-15,EMP012,Travel,Local Garage,1170.55,
+2024-03-30,EMP009,Tools & Equipment,TruckPro,853.68,
+2024-03-28,EMP002,Travel,Interstate Batteries,869.12,
+2024-05-29,EMP008,Tolls & Parking,Premier Tools,813.07,WO000314
+2024-05-14,EMP003,Office Supplies,Hotel,1397.3,WO000453
+2024-02-06,EMP008,Tolls & Parking,Shell Service,1249.76,
+2024-06-26,EMP003,Parts & Materials,Shell Service,992.28,
+2024-04-07,EMP002,Parts & Materials,NAPA Auto Parts,767.69,
+2024-03-15,EMP004,Tolls & Parking,TruckPro,260.27,
+2024-01-16,EMP010,Vehicle Maintenance,Interstate Batteries,1135.47,
+2024-05-08,EMP008,Vehicle Maintenance,Local Garage,980.59,
+2024-02-08,EMP008,Tools & Equipment,Local Garage,331.82,WO000585
+2024-04-16,EMP010,Parts & Materials,Parking Co.,46.4,
+2024-01-20,EMP002,Vehicle Maintenance,Airline,1214.38,
+2024-02-06,EMP009,Travel,Hotel,977.25,
+2024-06-29,EMP007,Parts & Materials,Amazon,843.24,
+2024-04-12,EMP013,Parts & Materials,Hotel,446.13,WO000656
+2024-04-27,EMP002,Office Supplies,Shell Service,1334.57,WO000658
+2024-05-16,EMP011,Vehicle Maintenance,Shell Service,1264.24,
+2024-05-29,EMP012,Parts & Materials,Interstate Batteries,1265.63,
+2024-04-11,EMP001,Vehicle Maintenance,Shell Service,921.69,
+2024-05-18,EMP007,Tools & Equipment,Shell Service,1370.36,
+2024-06-20,EMP004,Parts & Materials,Parking Co.,1325.71,
+2024-02-20,EMP008,Travel,TruckPro,857.07,
+2024-02-15,EMP005,Office Supplies,NAPA Auto Parts,1201.24,WO000128
+2024-04-29,EMP002,Vehicle Maintenance,Local Garage,419.5,
+2024-04-16,EMP006,Tools & Equipment,Amazon,844.34,
+2024-05-09,EMP005,Parts & Materials,Hotel,1289.9,
+2024-03-26,EMP014,Parts & Materials,Shell Service,1240.24,
+2024-03-31,EMP004,Tolls & Parking,Shell Service,372.21,
+2024-02-20,EMP008,Office Supplies,Premier Tools,454.48,
+2024-03-21,EMP007,Tolls & Parking,Shell Service,1146.1,
+2024-06-24,EMP014,Office Supplies,Amazon,1445.62,
+2024-02-17,EMP006,Office Supplies,NAPA Auto Parts,1333.43,WO000534
+2024-01-03,EMP011,Vehicle Maintenance,Airline,1111.59,
+2024-06-09,EMP001,Vehicle Maintenance,TruckPro,673.06,
+2024-02-18,EMP004,Tools & Equipment,Premier Tools,771.37,
+2024-02-18,EMP010,Tolls & Parking,Parking Co.,1369.57,
+2024-03-19,EMP005,Vehicle Maintenance,Local Garage,1499.41,WO000026
+2024-03-27,EMP009,Parts & Materials,Premier Tools,1264.97,
+2024-03-20,EMP002,Office Supplies,Local Garage,928.81,
+2024-05-29,EMP001,Travel,Amazon,171.7,
+2024-04-08,EMP002,Vehicle Maintenance,Interstate Batteries,983.01,WO000697
+2024-04-06,EMP002,Travel,Local Garage,679.83,
+2024-04-03,EMP014,Travel,TruckPro,1215.02,
+2024-03-28,EMP004,Vehicle Maintenance,Shell Service,850.61,WO000632
+2024-03-05,EMP011,Parts & Materials,Interstate Batteries,931.42,WO000248
+2024-06-27,EMP002,Parts & Materials,Shell Service,1105.5,
+2024-05-23,EMP009,Office Supplies,Hotel,526.43,WO000024
+2024-03-04,EMP008,Travel,Interstate Batteries,160.39,WO000660
+2024-03-24,EMP001,Tolls & Parking,Shell Service,633.01,
+2024-06-24,EMP013,Parts & Materials,Airline,1079.02,WO000636
+2024-02-16,EMP002,Parts & Materials,Shell Service,721.77,WO000396
+2024-02-12,EMP002,Vehicle Maintenance,Premier Tools,694.68,
+2024-01-17,EMP002,Tolls & Parking,Amazon,983.02,
+2024-05-20,EMP001,Tolls & Parking,Hotel,618.87,
+2024-05-02,EMP012,Travel,NAPA Auto Parts,116.35,
+2024-04-06,EMP004,Tools & Equipment,Local Garage,544.72,
+2024-06-21,EMP002,Training,NAPA Auto Parts,918.27,
+2024-04-30,EMP010,Tolls & Parking,Airline,1366.36,
+2024-06-19,EMP009,Parts & Materials,Hotel,943.88,
+2024-06-04,EMP007,Office Supplies,Interstate Batteries,515.2,WO000384
+2024-05-15,EMP007,Vehicle Maintenance,NAPA Auto Parts,575.95,
+2024-05-29,EMP009,Tools & Equipment,Amazon,549.94,
+2024-01-20,EMP006,Parts & Materials,Airline,1418.96,
+2024-02-03,EMP001,Parts & Materials,Airline,1201.29,WO000024
+2024-01-16,EMP001,Travel,Amazon,147.82,WO000209
+2024-03-30,EMP008,Parts & Materials,NAPA Auto Parts,1235.31,
+2024-04-19,EMP004,Vehicle Maintenance,Local Garage,380.1,
+2024-01-06,EMP005,Parts & Materials,NAPA Auto Parts,1213.85,
+2024-04-19,EMP004,Parts & Materials,Airline,1293.49,WO000456
+2024-06-18,EMP003,Training,Premier Tools,1105.62,
+2024-04-17,EMP002,Travel,Interstate Batteries,646.74,
+2024-01-06,EMP009,Office Supplies,Local Garage,82.37,
+2024-02-05,EMP001,Parts & Materials,Shell Service,1099.68,
+2024-05-15,EMP008,Travel,TruckPro,440.28,
+2024-04-11,EMP007,Tolls & Parking,TruckPro,1066.36,
+2024-01-20,EMP003,Parts & Materials,Local Garage,241.96,
+2024-03-24,EMP009,Parts & Materials,TruckPro,618.84,WO000211
+2024-04-02,EMP008,Vehicle Maintenance,TruckPro,918.97,
+2024-04-16,EMP010,Parts & Materials,Local Garage,1368.95,WO000164
+2024-05-29,EMP012,Parts & Materials,Amazon,298.41,
+2024-01-21,EMP011,Parts & Materials,Premier Tools,697.78,
+2024-01-09,EMP009,Office Supplies,TruckPro,615.58,
+2024-01-08,EMP009,Tolls & Parking,Parking Co.,148.42,
+2024-01-29,EMP002,Parts & Materials,Premier Tools,883.11,
+2024-04-15,EMP013,Vehicle Maintenance,NAPA Auto Parts,1112.78,
+2024-05-07,EMP001,Travel,TruckPro,76.24,
+2024-05-21,EMP010,Training,Local Garage,229.82,WO000673
+2024-02-15,EMP005,Parts & Materials,Premier Tools,1235.09,
+2024-02-15,EMP002,Travel,Premier Tools,1456.85,
+2024-01-17,EMP005,Tolls & Parking,TruckPro,136.3,WO000492
+2024-06-30,EMP006,Vehicle Maintenance,Premier Tools,218.25,
+2024-04-01,EMP008,Travel,Hotel,1287.07,
+2024-05-05,EMP010,Tools & Equipment,Premier Tools,1088.42,
+2024-05-16,EMP010,Travel,Premier Tools,1263.42,
+2024-04-20,EMP002,Training,Hotel,211.74,
+2024-01-02,EMP001,Parts & Materials,Airline,1180.02,WO000184
+2024-02-05,EMP007,Travel,Hotel,1410.85,WO000043
+2024-03-09,EMP005,Tolls & Parking,Airline,928.72,
+2024-06-04,EMP001,Office Supplies,Amazon,949.92,
+2024-03-08,EMP006,Parts & Materials,Hotel,964.78,
+2024-01-01,EMP009,Parts & Materials,Parking Co.,1137.3,
+2024-06-09,EMP003,Parts & Materials,Parking Co.,1065.57,
+2024-02-09,EMP013,Tools & Equipment,TruckPro,134.71,
+2024-03-22,EMP008,Tools & Equipment,TruckPro,1111.04,
+2024-05-15,EMP006,Travel,Premier Tools,918.63,WO000661
+2024-06-23,EMP004,Training,Hotel,1034.02,
+2024-02-28,EMP012,Tools & Equipment,Premier Tools,102.72,
+2024-05-07,EMP004,Parts & Materials,Interstate Batteries,587.14,
+2024-04-15,EMP013,Parts & Materials,Amazon,1089.6,
+2024-03-29,EMP009,Tolls & Parking,Airline,810.8,
+2024-02-09,EMP013,Vehicle Maintenance,Amazon,272.39,
+2024-04-06,EMP010,Vehicle Maintenance,Parking Co.,440.55,
+2024-02-20,EMP004,Parts & Materials,Premier Tools,1495.69,
+2024-03-07,EMP002,Vehicle Maintenance,Interstate Batteries,450.95,
+2024-02-22,EMP003,Travel,Local Garage,1432.38,
+2024-06-11,EMP007,Parts & Materials,Hotel,926.45,WO000012
+2024-02-23,EMP002,Vehicle Maintenance,Hotel,724.12,
+2024-04-11,EMP004,Vehicle Maintenance,Amazon,361.26,
+2024-02-25,EMP011,Tools & Equipment,Local Garage,523.34,WO000100
+2024-03-12,EMP002,Parts & Materials,Parking Co.,1305.13,WO000573
+2024-02-08,EMP004,Parts & Materials,TruckPro,1163.66,
+2024-05-31,EMP005,Parts & Materials,Parking Co.,835.67,
+2024-06-03,EMP004,Travel,Interstate Batteries,911.27,WO000097
+2024-06-16,EMP004,Tools & Equipment,Hotel,994.89,
+2024-02-01,EMP005,Training,Interstate Batteries,512.34,
+2024-02-27,EMP014,Parts & Materials,Premier Tools,918.12,
+2024-05-28,EMP009,Tolls & Parking,Airline,823.01,
+2024-06-24,EMP014,Office Supplies,Local Garage,291,WO000742
+2024-01-01,EMP014,Training,NAPA Auto Parts,254.28,
+2024-03-28,EMP009,Training,Shell Service,796.16,
+2024-05-19,EMP013,Tolls & Parking,Shell Service,542.01,WO000068
+2024-04-15,EMP008,Tools & Equipment,Interstate Batteries,1445.55,
+2024-02-10,EMP003,Tolls & Parking,Shell Service,1086.55,
+2024-05-10,EMP006,Vehicle Maintenance,Interstate Batteries,553.13,
+2024-06-20,EMP008,Tolls & Parking,Shell Service,440.87,
+2024-06-04,EMP009,Office Supplies,Amazon,712.03,
+2024-02-01,EMP010,Vehicle Maintenance,Local Garage,911.06,WO000373
+2024-02-13,EMP009,Travel,Amazon,1374.26,
+2024-05-25,EMP013,Tools & Equipment,TruckPro,675.8,WO000305
+2024-01-02,EMP005,Parts & Materials,Interstate Batteries,605.34,
+2024-01-07,EMP008,Vehicle Maintenance,NAPA Auto Parts,899.93,
+2024-06-11,EMP014,Tools & Equipment,Shell Service,671.32,WO000382
+2024-05-03,EMP004,Office Supplies,NAPA Auto Parts,229.22,
+2024-06-17,EMP012,Parts & Materials,Interstate Batteries,1021.59,WO000403
+2024-05-02,EMP012,Tools & Equipment,TruckPro,892.66,
+2024-02-25,EMP004,Parts & Materials,Shell Service,1231.48,
+2024-05-07,EMP005,Training,Interstate Batteries,664.63,WO000160
+2024-02-04,EMP011,Training,NAPA Auto Parts,1489.98,WO000469
+2024-05-04,EMP006,Tools & Equipment,Local Garage,1052.93,
+2024-03-28,EMP006,Parts & Materials,Amazon,1297.16,
+2024-06-30,EMP009,Tools & Equipment,Local Garage,179.14,WO000602
+2024-06-15,EMP013,Tools & Equipment,TruckPro,648.68,
+2024-06-26,EMP002,Travel,Hotel,132.44,
+2024-04-02,EMP001,Tools & Equipment,Premier Tools,584.51,
+2024-01-11,EMP007,Parts & Materials,Amazon,1356.42,WO000033
+2024-06-24,EMP011,Travel,NAPA Auto Parts,1489.99,
+2024-03-07,EMP009,Parts & Materials,Hotel,583.37,
+2024-06-30,EMP008,Tools & Equipment,Amazon,784.24,WO000084
+2024-01-12,EMP006,Parts & Materials,Interstate Batteries,271.38,
+2024-02-04,EMP008,Travel,Amazon,49.72,
+2024-02-27,EMP011,Vehicle Maintenance,Amazon,215.18,
+2024-02-13,EMP008,Parts & Materials,TruckPro,86.27,
+2024-05-06,EMP003,Training,Interstate Batteries,1106.35,
+2024-02-21,EMP014,Parts & Materials,Amazon,1027.08,
+2024-04-16,EMP002,Parts & Materials,Interstate Batteries,949.74,
+2024-01-18,EMP002,Travel,Shell Service,97.4,
+2024-03-13,EMP012,Parts & Materials,Premier Tools,1042.51,
+2024-04-16,EMP007,Tools & Equipment,NAPA Auto Parts,669.81,
+2024-05-15,EMP001,Vehicle Maintenance,Amazon,701.14,WO000008
+2024-02-03,EMP003,Office Supplies,Local Garage,1392.55,
+2024-05-20,EMP005,Vehicle Maintenance,Premier Tools,897.46,
+2024-06-05,EMP003,Travel,Amazon,1124.47,
+2024-05-04,EMP003,Tolls & Parking,Shell Service,1214.52,
+2024-02-19,EMP001,Vehicle Maintenance,Airline,927.63,
+2024-01-08,EMP002,Travel,Interstate Batteries,34.38,
+2024-04-07,EMP004,Office Supplies,Premier Tools,1025.12,
+2024-03-19,EMP012,Parts & Materials,Shell Service,972.79,
+2024-03-13,EMP003,Vehicle Maintenance,Local Garage,675.96,
+2024-06-14,EMP005,Vehicle Maintenance,NAPA Auto Parts,1054.93,WO000108
+2024-05-09,EMP012,Travel,Local Garage,767.67,
+2024-05-08,EMP011,Training,Hotel,1471.09,
+2024-06-18,EMP002,Travel,Interstate Batteries,540.45,WO000318
+2024-05-11,EMP003,Tolls & Parking,Parking Co.,292.34,
+2024-06-24,EMP003,Vehicle Maintenance,TruckPro,428.17,
+2024-01-20,EMP001,Training,TruckPro,633.43,WO000507
+2024-06-16,EMP006,Tools & Equipment,TruckPro,187.06,WO000129
+2024-04-20,EMP011,Parts & Materials,NAPA Auto Parts,1459.66,
+2024-01-03,EMP012,Tools & Equipment,TruckPro,397.6,
+2024-03-17,EMP003,Tools & Equipment,Shell Service,1082.53,
+2024-01-30,EMP004,Vehicle Maintenance,Shell Service,854.27,WO000824
+2024-02-22,EMP001,Parts & Materials,TruckPro,37.73,WO000849
+2024-01-06,EMP002,Parts & Materials,Premier Tools,1281.5,
+2024-04-03,EMP007,Parts & Materials,Local Garage,464.68,
+2024-01-31,EMP004,Parts & Materials,Parking Co.,563.96,
+2024-03-11,EMP006,Vehicle Maintenance,TruckPro,1060.18,
+2024-02-02,EMP009,Vehicle Maintenance,NAPA Auto Parts,252.65,
+2024-06-09,EMP005,Vehicle Maintenance,Shell Service,582.06,
+2024-06-11,EMP013,Tolls & Parking,Local Garage,1164.92,WO000840
+2024-01-03,EMP003,Vehicle Maintenance,Shell Service,896.54,
+2024-04-24,EMP005,Parts & Materials,TruckPro,740.07,
+2024-02-08,EMP008,Vehicle Maintenance,Amazon,817.52,
+2024-05-11,EMP006,Vehicle Maintenance,Local Garage,636.81,
+2024-06-27,EMP010,Office Supplies,NAPA Auto Parts,350.9,
+2024-06-06,EMP002,Office Supplies,Hotel,600.09,WO000414
+2024-06-15,EMP004,Vehicle Maintenance,Hotel,360.68,
+2024-02-05,EMP010,Parts & Materials,Airline,1346.15,
+2024-02-08,EMP006,Tolls & Parking,Parking Co.,1179.9,
+2024-05-25,EMP009,Tools & Equipment,Airline,637.58,
+2024-01-21,EMP011,Tools & Equipment,Airline,1279.1,
+2024-03-24,EMP005,Travel,NAPA Auto Parts,1016.5,
+2024-06-20,EMP008,Vehicle Maintenance,TruckPro,182.98,WO000235
+2024-06-29,EMP002,Training,NAPA Auto Parts,724.21,
+2024-04-18,EMP001,Training,TruckPro,757.48,
+2024-05-04,EMP005,Parts & Materials,Parking Co.,108.17,
+2024-03-12,EMP009,Office Supplies,Parking Co.,1180.58,WO000677
+2024-02-13,EMP003,Office Supplies,Amazon,278.06,
+2024-03-28,EMP013,Vehicle Maintenance,Shell Service,922.85,
+2024-06-13,EMP005,Travel,Local Garage,715.97,
+2024-06-14,EMP010,Tools & Equipment,Premier Tools,1414.86,
+2024-05-04,EMP014,Vehicle Maintenance,Airline,225.66,
+2024-05-25,EMP002,Vehicle Maintenance,Local Garage,789.52,
+2024-01-25,EMP010,Training,NAPA Auto Parts,1397.91,
+2024-03-07,EMP003,Tools & Equipment,Interstate Batteries,1404.32,WO000224
+2024-01-20,EMP001,Vehicle Maintenance,Interstate Batteries,795.29,
+2024-05-14,EMP001,Training,Parking Co.,970.74,WO000201
+2024-01-25,EMP010,Training,Premier Tools,1472.17,
+2024-01-16,EMP009,Vehicle Maintenance,Parking Co.,1296.92,
+2024-03-08,EMP009,Parts & Materials,Hotel,222.8,
+2024-05-25,EMP013,Tools & Equipment,Local Garage,964.58,
+2024-04-29,EMP008,Training,Amazon,1078,
+2024-04-14,EMP006,Vehicle Maintenance,Parking Co.,1131.08,WO000870
+2024-02-29,EMP003,Parts & Materials,Amazon,1007.1,
+2024-04-20,EMP001,Parts & Materials,Airline,538.99,
+2024-02-19,EMP005,Vehicle Maintenance,Shell Service,1074.28,
+2024-05-19,EMP008,Vehicle Maintenance,TruckPro,1151.84,
+2024-02-02,EMP014,Parts & Materials,Airline,487.27,
+2024-01-13,EMP004,Tolls & Parking,Hotel,1300.83,
+2024-06-26,EMP010,Parts & Materials,TruckPro,1165.75,WO000149
+2024-01-05,EMP001,Vehicle Maintenance,Premier Tools,629.97,
+2024-02-12,EMP003,Parts & Materials,Amazon,1258.74,
+2024-01-13,EMP008,Training,Amazon,221.77,
+2024-04-17,EMP011,Travel,Local Garage,847.5,
+2024-02-13,EMP003,Vehicle Maintenance,Premier Tools,1292.51,WO000724
+2024-01-30,EMP004,Tolls & Parking,Local Garage,979.53,
+2024-01-26,EMP009,Vehicle Maintenance,Local Garage,606.53,WO000047
+2024-01-12,EMP001,Vehicle Maintenance,Airline,965.77,
+2024-04-06,EMP008,Tolls & Parking,NAPA Auto Parts,597.95,WO000168
+2024-04-23,EMP010,Parts & Materials,NAPA Auto Parts,712.61,
+2024-04-19,EMP005,Tolls & Parking,Interstate Batteries,562.92,
+2024-05-22,EMP003,Tolls & Parking,Amazon,1430.38,WO000348
+2024-05-14,EMP001,Parts & Materials,Shell Service,680.53,
+2024-04-18,EMP003,Vehicle Maintenance,Amazon,644.44,
+2024-01-10,EMP004,Tolls & Parking,Hotel,828.27,WO000397
+2024-02-20,EMP008,Tolls & Parking,Parking Co.,601.38,
+2024-01-25,EMP008,Vehicle Maintenance,Local Garage,1226.94,
+2024-02-26,EMP007,Training,Interstate Batteries,880.4,WO000058
+2024-04-01,EMP011,Tools & Equipment,Local Garage,677.61,
+2024-04-22,EMP007,Parts & Materials,Hotel,559.71,
+2024-01-09,EMP007,Parts & Materials,Shell Service,278.48,WO000497
+2024-04-07,EMP013,Tolls & Parking,TruckPro,326.38,
+2024-05-19,EMP006,Tolls & Parking,Amazon,800.64,WO000429
+2024-03-23,EMP008,Tolls & Parking,TruckPro,1455.3,
+2024-05-17,EMP005,Vehicle Maintenance,Shell Service,187.38,
+2024-03-23,EMP007,Travel,Interstate Batteries,884.41,
+2024-02-06,EMP002,Vehicle Maintenance,Airline,1446.76,WO000205
+2024-04-30,EMP013,Vehicle Maintenance,Parking Co.,1471.55,
+2024-04-02,EMP003,Training,TruckPro,643.84,
+2024-04-21,EMP007,Training,Airline,887.3,
+2024-05-18,EMP008,Parts & Materials,Shell Service,964.67,
+2024-04-14,EMP006,Parts & Materials,NAPA Auto Parts,275.34,WO000205
+2024-01-01,EMP009,Tools & Equipment,Interstate Batteries,843.06,
+2024-01-04,EMP013,Vehicle Maintenance,Interstate Batteries,713.44,
+2024-03-07,EMP001,Parts & Materials,Parking Co.,1233.49,
+2024-02-04,EMP008,Tools & Equipment,Interstate Batteries,1082.93,
+2024-05-14,EMP008,Parts & Materials,NAPA Auto Parts,426.36,
+2024-06-14,EMP005,Tools & Equipment,Local Garage,835.56,WO000101
+2024-06-16,EMP002,Vehicle Maintenance,Hotel,1318.74,
+2024-06-26,EMP007,Travel,Shell Service,1491.67,WO000416
+2024-05-16,EMP004,Travel,Parking Co.,1393.73,
+2024-02-20,EMP012,Parts & Materials,Interstate Batteries,795.36,WO000900
+2024-03-12,EMP014,Travel,Interstate Batteries,576.53,
+2024-06-04,EMP008,Parts & Materials,Hotel,674.09,
+2024-03-30,EMP006,Parts & Materials,Parking Co.,1218.99,
+2024-04-28,EMP011,Tolls & Parking,Shell Service,1407.09,
+2024-06-30,EMP008,Vehicle Maintenance,Interstate Batteries,201.21,WO000271
+2024-03-14,EMP013,Office Supplies,Premier Tools,298.11,
+2024-01-27,EMP002,Parts & Materials,TruckPro,1130.67,
+2024-03-24,EMP010,Travel,Shell Service,235.23,
+2024-04-29,EMP014,Vehicle Maintenance,Shell Service,465.47,WO000814
+2024-05-28,EMP007,Parts & Materials,Premier Tools,26.56,
+2024-04-12,EMP005,Vehicle Maintenance,Airline,1123.6,
+2024-04-26,EMP003,Vehicle Maintenance,Hotel,1457.12,
+2024-02-08,EMP003,Travel,Premier Tools,229.8,
+2024-05-09,EMP013,Parts & Materials,Local Garage,1472.49,
+2024-04-07,EMP004,Tolls & Parking,Airline,835.7,
+2024-05-25,EMP008,Travel,TruckPro,670.5,
+2024-01-05,EMP008,Office Supplies,Premier Tools,892.48,WO000150
+2024-03-24,EMP004,Travel,Hotel,1381.69,
+2024-04-30,EMP003,Parts & Materials,Hotel,105.88,
+2024-05-13,EMP004,Travel,Hotel,328.39,WO000483
+2024-06-10,EMP008,Tools & Equipment,TruckPro,922.07,WO000260
+2024-02-08,EMP004,Parts & Materials,Interstate Batteries,879.31,WO000373
+2024-02-12,EMP001,Parts & Materials,Amazon,167.26,
+2024-03-16,EMP004,Parts & Materials,Local Garage,803.68,WO000407
+2024-06-25,EMP007,Tools & Equipment,NAPA Auto Parts,1478.27,
+2024-01-16,EMP002,Tools & Equipment,Shell Service,151.2,WO000320
+2024-06-14,EMP007,Vehicle Maintenance,TruckPro,301.85,
+2024-04-28,EMP002,Parts & Materials,Premier Tools,115.5,
+2024-04-15,EMP008,Vehicle Maintenance,Amazon,762.41,WO000805
+2024-03-21,EMP009,Travel,Amazon,503.44,WO000316
+2024-01-17,EMP009,Tolls & Parking,Premier Tools,748.27,
+2024-02-07,EMP008,Travel,Shell Service,439.6,
+2024-03-26,EMP003,Tools & Equipment,NAPA Auto Parts,373.37,
+2024-02-27,EMP006,Tolls & Parking,Local Garage,387.91,
+2024-02-14,EMP001,Vehicle Maintenance,Parking Co.,140.06,
+2024-04-06,EMP014,Parts & Materials,Local Garage,387.53,
+2024-03-24,EMP001,Parts & Materials,NAPA Auto Parts,388.61,
+2024-02-03,EMP004,Vehicle Maintenance,NAPA Auto Parts,127.66,
+2024-05-24,EMP008,Parts & Materials,Interstate Batteries,1115.14,WO000282
+2024-06-08,EMP005,Parts & Materials,Amazon,185.7,
+2024-06-16,EMP002,Parts & Materials,Local Garage,947.19,
+2024-01-08,EMP008,Parts & Materials,NAPA Auto Parts,1308.11,WO000186
+2024-03-31,EMP002,Vehicle Maintenance,Airline,36.6,
+2024-04-25,EMP009,Office Supplies,Interstate Batteries,795.2,WO000032
+2024-01-06,EMP011,Vehicle Maintenance,Local Garage,1407.53,
+2024-06-20,EMP008,Vehicle Maintenance,Shell Service,439.83,
+2024-03-31,EMP008,Parts & Materials,Parking Co.,712.22,
+2024-03-15,EMP011,Vehicle Maintenance,TruckPro,1131,
+2024-01-06,EMP003,Parts & Materials,Parking Co.,949.32,WO000637
+2024-05-01,EMP009,Parts & Materials,Interstate Batteries,328.98,
+2024-01-08,EMP008,Vehicle Maintenance,TruckPro,872.63,
+2024-05-21,EMP002,Vehicle Maintenance,Amazon,175.74,
+2024-04-24,EMP006,Vehicle Maintenance,NAPA Auto Parts,1306.55,
+2024-04-08,EMP006,Tools & Equipment,TruckPro,963.08,
+2024-03-10,EMP002,Vehicle Maintenance,Parking Co.,564.17,
+2024-05-11,EMP006,Office Supplies,Local Garage,1131.21,
+2024-02-18,EMP010,Training,Amazon,907.33,
+2024-05-22,EMP009,Tolls & Parking,Parking Co.,510.91,
+2024-06-03,EMP012,Training,Amazon,944,
+2024-03-21,EMP007,Vehicle Maintenance,Amazon,96.52,
+2024-06-25,EMP006,Vehicle Maintenance,Airline,167.09,WO000631
+2024-03-03,EMP005,Tolls & Parking,Premier Tools,547.78,
+2024-06-27,EMP003,Travel,NAPA Auto Parts,440.99,
+2024-04-09,EMP002,Travel,Interstate Batteries,79.09,WO000753
+2024-04-24,EMP004,Vehicle Maintenance,Local Garage,1137.76,
+2024-02-21,EMP003,Tolls & Parking,Airline,103.95,
+2024-04-15,EMP005,Office Supplies,Amazon,384.43,
+2024-01-02,EMP011,Vehicle Maintenance,Premier Tools,177.92,
+2024-06-10,EMP002,Office Supplies,Airline,180.73,
+2024-01-22,EMP007,Vehicle Maintenance,Hotel,1375.62,WO000340
+2024-06-16,EMP009,Tools & Equipment,Local Garage,98.37,
+2024-02-28,EMP001,Training,Local Garage,618.91,
+2024-02-07,EMP002,Parts & Materials,Amazon,968.19,
+2024-02-16,EMP014,Tolls & Parking,Airline,939.68,
+2024-01-14,EMP001,Parts & Materials,Amazon,1044.73,
+2024-03-07,EMP007,Training,NAPA Auto Parts,481.04,WO000450
+2024-03-10,EMP009,Parts & Materials,Hotel,644.85,WO000537
+2024-01-11,EMP013,Parts & Materials,Shell Service,252.02,WO000634
+2024-03-21,EMP007,Tools & Equipment,NAPA Auto Parts,705.09,
+2024-01-09,EMP008,Travel,Premier Tools,387.33,
+2024-04-04,EMP006,Vehicle Maintenance,Parking Co.,727.3,
+2024-02-01,EMP006,Office Supplies,Local Garage,376.92,WO000233
+2024-01-30,EMP007,Parts & Materials,NAPA Auto Parts,308.38,WO000761
+2024-01-16,EMP006,Tools & Equipment,Premier Tools,1454.68,
+2024-06-11,EMP002,Parts & Materials,TruckPro,753.69,
+2024-06-06,EMP008,Training,Parking Co.,219.62,
+2024-05-25,EMP003,Tolls & Parking,Premier Tools,413,
+2024-05-24,EMP014,Parts & Materials,Premier Tools,225.88,
+2024-01-15,EMP004,Travel,Interstate Batteries,781.98,
+2024-01-07,EMP002,Tolls & Parking,Airline,421.67,
+2024-03-10,EMP008,Tools & Equipment,Premier Tools,271.48,
+2024-03-03,EMP012,Parts & Materials,Local Garage,736.34,
+2024-01-17,EMP004,Vehicle Maintenance,Local Garage,232.41,WO000084
+2024-05-06,EMP009,Travel,Amazon,1343.85,
+2024-01-25,EMP008,Travel,Airline,781.79,WO000321
+2024-02-05,EMP004,Tools & Equipment,Shell Service,1408.5,
+2024-06-25,EMP009,Parts & Materials,Hotel,527.09,
+2024-06-01,EMP009,Vehicle Maintenance,Interstate Batteries,49.04,WO000077
+2024-04-09,EMP005,Tools & Equipment,Amazon,1444.07,WO000715
+2024-03-14,EMP007,Vehicle Maintenance,Parking Co.,258.31,
+2024-02-09,EMP005,Parts & Materials,TruckPro,107.47,WO000550
+2024-02-25,EMP013,Parts & Materials,Airline,1448.11,
+2024-02-27,EMP012,Parts & Materials,Interstate Batteries,783.67,
+2024-02-04,EMP003,Vehicle Maintenance,NAPA Auto Parts,542.48,
+2024-04-24,EMP013,Training,NAPA Auto Parts,767.05,WO000153
+2024-06-04,EMP002,Parts & Materials,NAPA Auto Parts,1247.16,WO000056
+2024-05-14,EMP011,Tolls & Parking,Amazon,599.17,
+2024-01-24,EMP013,Parts & Materials,Amazon,1274.47,
+2024-04-05,EMP006,Parts & Materials,Interstate Batteries,1474.94,
+2024-05-14,EMP012,Tools & Equipment,Local Garage,756.85,
+2024-06-22,EMP004,Training,Shell Service,409.24,
+2024-01-26,EMP009,Parts & Materials,Local Garage,1028.85,WO000696
+2024-06-03,EMP008,Vehicle Maintenance,NAPA Auto Parts,1435.74,WO000837
+2024-05-09,EMP009,Parts & Materials,Shell Service,885,
+2024-03-22,EMP007,Office Supplies,Local Garage,1429.37,WO000883
+2024-01-16,EMP014,Tolls & Parking,Premier Tools,1236.1,WO000900
+2024-04-04,EMP007,Tolls & Parking,TruckPro,217.82,
+2024-06-19,EMP004,Vehicle Maintenance,Local Garage,673.07,
+2024-04-19,EMP007,Vehicle Maintenance,TruckPro,272.66,
+2024-06-19,EMP011,Travel,Interstate Batteries,56.2,WO000398
+2024-03-11,EMP001,Parts & Materials,Hotel,970,
+2024-01-25,EMP011,Training,Premier Tools,311.81,
+2024-05-03,EMP005,Tolls & Parking,Airline,929.42,
+2024-01-03,EMP001,Travel,Airline,451.59,
+2024-03-11,EMP003,Office Supplies,Interstate Batteries,87.56,
+2024-02-12,EMP013,Vehicle Maintenance,Premier Tools,308.72,
+2024-06-25,EMP002,Vehicle Maintenance,Hotel,129.69,
+2024-05-23,EMP013,Parts & Materials,Interstate Batteries,564.17,
+2024-04-08,EMP014,Vehicle Maintenance,Shell Service,329.75,
+2024-04-17,EMP008,Parts & Materials,Parking Co.,1112.79,
+2024-05-31,EMP001,Parts & Materials,Parking Co.,223.05,
+2024-05-01,EMP001,Travel,TruckPro,1110.2,
+2024-03-30,EMP006,Vehicle Maintenance,Hotel,133.56,
+2024-05-23,EMP011,Travel,Shell Service,1379.3,
+2024-04-24,EMP004,Travel,NAPA Auto Parts,1462.94,
+2024-06-25,EMP013,Travel,Hotel,687.37,WO000808
+2024-03-04,EMP003,Tools & Equipment,Airline,707.73,
+2024-02-02,EMP003,Training,Parking Co.,665.04,
+2024-05-19,EMP008,Vehicle Maintenance,Parking Co.,670.43,
+2024-05-09,EMP009,Office Supplies,Amazon,1398.27,
+2024-06-26,EMP009,Tools & Equipment,Hotel,148.27,WO000233
+2024-02-05,EMP003,Training,Airline,1136.88,
+2024-03-20,EMP008,Parts & Materials,Shell Service,1491.54,WO000445
+2024-02-08,EMP001,Tools & Equipment,TruckPro,1323.96,WO000770
+2024-03-10,EMP005,Travel,TruckPro,1153.28,WO000717
+2024-05-31,EMP002,Vehicle Maintenance,Hotel,536.22,
+2024-03-10,EMP003,Parts & Materials,Hotel,200.07,
+2024-03-15,EMP003,Parts & Materials,Shell Service,1476.82,
+2024-03-19,EMP009,Parts & Materials,Amazon,1423.55,
+2024-01-21,EMP003,Vehicle Maintenance,Local Garage,242.12,
+2024-01-12,EMP012,Parts & Materials,NAPA Auto Parts,1313.12,
+2024-05-10,EMP008,Travel,Interstate Batteries,765.81,
+2024-01-23,EMP007,Parts & Materials,Local Garage,1008.36,
+2024-06-29,EMP002,Parts & Materials,TruckPro,1360.73,
+2024-02-28,EMP006,Parts & Materials,Shell Service,762.63,
+2024-02-29,EMP008,Vehicle Maintenance,Premier Tools,736.27,
+2024-06-24,EMP006,Tools & Equipment,TruckPro,628.37,
+2024-02-18,EMP003,Vehicle Maintenance,Local Garage,1467.02,
+2024-02-11,EMP008,Parts & Materials,Shell Service,404.24,
+2024-02-04,EMP003,Tolls & Parking,Amazon,1497.58,
+2024-04-02,EMP009,Travel,Interstate Batteries,554.3,WO000530
+2024-06-06,EMP001,Parts & Materials,Shell Service,420.24,
+2024-01-01,EMP007,Tools & Equipment,Local Garage,1020.84,
+2024-06-08,EMP004,Parts & Materials,TruckPro,700.28,
+2024-03-07,EMP005,Tools & Equipment,TruckPro,1165.53,
+2024-05-12,EMP005,Parts & Materials,Amazon,1008.53,WO000776
+2024-03-11,EMP008,Vehicle Maintenance,Airline,268.28,
+2024-03-02,EMP001,Vehicle Maintenance,Local Garage,177.91,
+2024-01-25,EMP004,Parts & Materials,Parking Co.,1079.5,WO000229
+2024-02-22,EMP004,Tools & Equipment,Local Garage,609.68,
+2024-06-06,EMP008,Travel,Premier Tools,705.04,
+2024-05-05,EMP003,Travel,Hotel,127.82,
+2024-01-18,EMP006,Parts & Materials,NAPA Auto Parts,783.11,WO000339
+2024-02-09,EMP012,Tolls & Parking,Shell Service,1253.6,
+2024-01-10,EMP001,Parts & Materials,Airline,140.35,
+2024-03-07,EMP004,Parts & Materials,Shell Service,1464.53,
+2024-04-11,EMP005,Parts & Materials,TruckPro,481.84,WO000503
+2024-02-19,EMP004,Tolls & Parking,Interstate Batteries,723.34,
+2024-06-14,EMP007,Vehicle Maintenance,Hotel,1131,
+2024-03-13,EMP008,Parts & Materials,TruckPro,112.06,WO000044
+2024-02-14,EMP006,Vehicle Maintenance,Shell Service,337.16,
+2024-03-14,EMP011,Vehicle Maintenance,Hotel,1003.21,
+2024-02-23,EMP002,Tolls & Parking,Interstate Batteries,1057.28,
+2024-02-10,EMP012,Travel,Interstate Batteries,466.8,
+2024-01-23,EMP003,Parts & Materials,TruckPro,1075.72,WO000007
+2024-03-28,EMP003,Parts & Materials,Parking Co.,1170.51,
+2024-04-04,EMP007,Vehicle Maintenance,Amazon,865.59,
+2024-04-15,EMP014,Tolls & Parking,Shell Service,855.32,
+2024-01-07,EMP007,Parts & Materials,NAPA Auto Parts,44.78,
+2024-04-13,EMP003,Parts & Materials,Amazon,1374.38,
+2024-02-15,EMP006,Vehicle Maintenance,Premier Tools,550.42,WO000742
+2024-05-09,EMP007,Tolls & Parking,Airline,257.57,
+2024-05-16,EMP004,Parts & Materials,Shell Service,1136.59,
+2024-06-23,EMP013,Tolls & Parking,Parking Co.,343.83,WO000634
+2024-01-26,EMP002,Parts & Materials,Parking Co.,145.1,
+2024-05-12,EMP006,Tools & Equipment,Airline,369.71,
+2024-04-29,EMP001,Vehicle Maintenance,NAPA Auto Parts,1499.51,
+2024-06-23,EMP002,Parts & Materials,Hotel,1044.49,
+2024-06-03,EMP003,Vehicle Maintenance,Amazon,597.73,
+2024-06-14,EMP010,Travel,Interstate Batteries,1240.97,WO000238
+2024-05-22,EMP009,Travel,Parking Co.,1299.56,
+2024-02-10,EMP014,Office Supplies,NAPA Auto Parts,337.72,WO000744
+2024-05-18,EMP007,Vehicle Maintenance,NAPA Auto Parts,660.62,
+2024-01-23,EMP009,Training,Shell Service,232.64,
+2024-04-20,EMP007,Travel,Shell Service,449.42,
+2024-06-11,EMP009,Tolls & Parking,Shell Service,533.73,
+2024-06-27,EMP005,Vehicle Maintenance,Airline,1302.16,
+2024-06-28,EMP010,Parts & Materials,NAPA Auto Parts,1461.58,WO000831
+2024-04-02,EMP006,Tools & Equipment,Parking Co.,1148.37,
+2024-04-23,EMP006,Tools & Equipment,Shell Service,1412.76,
+2024-03-23,EMP007,Training,Amazon,578.4,
+2024-02-02,EMP007,Parts & Materials,NAPA Auto Parts,475.5,
+2024-05-20,EMP011,Parts & Materials,Amazon,1220.58,WO000631
+2024-02-05,EMP005,Parts & Materials,Shell Service,329.33,
+2024-05-20,EMP008,Vehicle Maintenance,Interstate Batteries,196.6,
+2024-01-09,EMP009,Parts & Materials,Amazon,1320.1,
+2024-01-29,EMP003,Parts & Materials,Local Garage,514.86,
+2024-03-24,EMP008,Parts & Materials,Local Garage,552.5,
+2024-02-07,EMP006,Vehicle Maintenance,Amazon,1074.58,
+2024-01-18,EMP009,Training,Amazon,1158.82,
+2024-01-22,EMP006,Vehicle Maintenance,Airline,320.98,
+2024-05-16,EMP012,Travel,Parking Co.,1446.9,
+2024-06-20,EMP010,Tolls & Parking,Local Garage,271.87,WO000736
+2024-04-08,EMP009,Parts & Materials,Shell Service,526.69,
+2024-03-27,EMP001,Tolls & Parking,Hotel,939.75,
+2024-03-31,EMP004,Parts & Materials,Interstate Batteries,714.17,
+2024-05-21,EMP004,Tolls & Parking,Airline,738.33,
+2024-03-30,EMP005,Parts & Materials,Amazon,562.15,WO000516
+2024-05-04,EMP001,Vehicle Maintenance,Premier Tools,1348.99,WO000241
+2024-06-02,EMP011,Vehicle Maintenance,Airline,1355.27,
+2024-01-07,EMP007,Tolls & Parking,Hotel,333.48,WO000523
+2024-03-10,EMP005,Training,Hotel,1464.6,
+2024-02-10,EMP006,Vehicle Maintenance,Airline,1288.89,
+2024-03-04,EMP014,Parts & Materials,Interstate Batteries,1314.21,
+2024-05-08,EMP002,Travel,Shell Service,235.53,
+2024-03-23,EMP008,Parts & Materials,Airline,805.4,
+2024-06-26,EMP009,Parts & Materials,Airline,1484.18,WO000038
+2024-06-13,EMP008,Office Supplies,Airline,118.83,
+2024-04-20,EMP005,Parts & Materials,Airline,1204.91,
+2024-06-12,EMP008,Tolls & Parking,NAPA Auto Parts,1025.7,
+2024-01-30,EMP008,Tools & Equipment,Airline,1250.04,
+2024-04-07,EMP007,Vehicle Maintenance,NAPA Auto Parts,775.22,WO000744
+2024-02-24,EMP011,Parts & Materials,Shell Service,841.1,
+2024-01-30,EMP011,Training,Parking Co.,1314.2,
+2024-04-25,EMP011,Travel,Shell Service,201.09,
+2024-05-26,EMP010,Parts & Materials,NAPA Auto Parts,211.52,
+2024-02-06,EMP008,Travel,NAPA Auto Parts,903.64,
+2024-01-28,EMP010,Parts & Materials,Premier Tools,730.93,
+2024-02-28,EMP012,Office Supplies,Airline,886.03,
+2024-06-14,EMP001,Travel,Hotel,722.87,WO000823
+2024-03-15,EMP012,Travel,Local Garage,784.96,WO000087
+2024-06-05,EMP001,Office Supplies,Local Garage,1299.12,
+2024-05-03,EMP005,Travel,Shell Service,1158.64,WO000819
+2024-03-24,EMP002,Vehicle Maintenance,Amazon,99.06,WO000531
+2024-04-05,EMP002,Vehicle Maintenance,TruckPro,1029.98,
+2024-06-22,EMP004,Tools & Equipment,Interstate Batteries,315.68,
+2024-03-10,EMP001,Tools & Equipment,TruckPro,129.12,
+2024-01-15,EMP002,Vehicle Maintenance,NAPA Auto Parts,1311.74,WO000519
+2024-04-25,EMP003,Travel,Premier Tools,791.44,WO000034
+2024-01-10,EMP006,Vehicle Maintenance,Hotel,755.74,
+2024-01-02,EMP007,Tools & Equipment,Airline,1057.22,
+2024-05-30,EMP006,Training,Interstate Batteries,164.56,
+2024-04-07,EMP012,Travel,Interstate Batteries,700.12,
+2024-04-29,EMP006,Vehicle Maintenance,Amazon,536.85,WO000676
+2024-04-03,EMP003,Tools & Equipment,Parking Co.,848.74,WO000240
+2024-03-31,EMP007,Parts & Materials,Local Garage,1407.18,
+2024-06-15,EMP003,Tolls & Parking,Amazon,904.25,WO000376
+2024-05-10,EMP009,Vehicle Maintenance,Hotel,356.31,
+2024-06-24,EMP003,Parts & Materials,Airline,270.53,
+2024-05-29,EMP008,Tools & Equipment,Airline,258.04,WO000471
+2024-06-07,EMP014,Parts & Materials,Hotel,534.16,
+2024-02-01,EMP004,Office Supplies,Interstate Batteries,1496.2,
+2024-03-11,EMP006,Tools & Equipment,NAPA Auto Parts,649.97,
+2024-02-02,EMP003,Parts & Materials,TruckPro,239.07,
+2024-02-08,EMP009,Vehicle Maintenance,Amazon,278.46,
+2024-06-03,EMP009,Vehicle Maintenance,TruckPro,813.8,
+2024-03-16,EMP013,Tools & Equipment,Parking Co.,823.99,
+2024-06-28,EMP004,Parts & Materials,Premier Tools,577.75,WO000803
+2024-04-10,EMP005,Vehicle Maintenance,Parking Co.,567.48,
+2024-05-11,EMP001,Office Supplies,Parking Co.,162.79,
+2024-03-27,EMP010,Training,NAPA Auto Parts,437.61,WO000272
+2024-02-12,EMP004,Parts & Materials,Airline,1137.74,WO000060
+2024-03-07,EMP007,Parts & Materials,Premier Tools,774.26,
+2024-03-11,EMP008,Parts & Materials,Interstate Batteries,1308.32,
+2024-04-25,EMP005,Parts & Materials,Shell Service,151.81,
+2024-04-14,EMP014,Travel,Airline,1119.15,
+2024-06-03,EMP002,Office Supplies,Airline,1191.64,
+2024-04-16,EMP008,Tools & Equipment,Amazon,577.47,WO000595
+2024-01-30,EMP012,Tools & Equipment,Parking Co.,1207.47,WO000504
+2024-03-06,EMP001,Tolls & Parking,Hotel,140.16,
+2024-05-18,EMP001,Tools & Equipment,Parking Co.,498.53,
+2024-03-29,EMP013,Travel,Parking Co.,190.07,
+2024-03-26,EMP002,Parts & Materials,Local Garage,419.69,
+2024-06-03,EMP009,Training,Airline,235.05,
+2024-05-20,EMP004,Travel,Airline,568.4,
+2024-03-15,EMP006,Vehicle Maintenance,Local Garage,1419.29,
+2024-01-18,EMP012,Parts & Materials,Parking Co.,135.69,WO000105
+2024-04-13,EMP005,Parts & Materials,TruckPro,437.78,
+2024-01-09,EMP013,Tolls & Parking,Amazon,123.25,
+2024-02-07,EMP008,Vehicle Maintenance,Parking Co.,765.95,
+2024-03-31,EMP007,Tools & Equipment,Amazon,829.69,
+2024-03-22,EMP005,Tolls & Parking,NAPA Auto Parts,495.07,WO000376
+2024-06-21,EMP007,Parts & Materials,Amazon,1136.84,
+2024-03-09,EMP005,Vehicle Maintenance,Airline,1134.67,
+2024-02-12,EMP014,Parts & Materials,Interstate Batteries,314.93,
+2024-02-17,EMP009,Parts & Materials,Shell Service,613.89,
+2024-01-05,EMP007,Parts & Materials,Parking Co.,133.37,
+2024-06-28,EMP014,Parts & Materials,Shell Service,229.47,
+2024-04-12,EMP002,Travel,Parking Co.,87.29,
+2024-03-04,EMP007,Office Supplies,Interstate Batteries,261.31,
+2024-01-01,EMP007,Parts & Materials,Interstate Batteries,164.16,WO000490
+2024-01-27,EMP009,Parts & Materials,Interstate Batteries,539.11,
+2024-01-15,EMP003,Vehicle Maintenance,Local Garage,953.05,
+2024-04-10,EMP011,Tolls & Parking,Airline,600.61,WO000691
+2024-05-07,EMP012,Parts & Materials,Local Garage,722.33,WO000480
+2024-06-14,EMP012,Tolls & Parking,Shell Service,475.14,
+2024-02-09,EMP005,Parts & Materials,Shell Service,254.79,
+2024-04-19,EMP003,Office Supplies,Shell Service,1221.54,
+2024-06-27,EMP013,Vehicle Maintenance,Hotel,93.37,
+2024-01-12,EMP008,Travel,TruckPro,932.11,
+2024-01-13,EMP011,Travel,Premier Tools,244.1,
+2024-04-10,EMP011,Parts & Materials,NAPA Auto Parts,157.73,
+2024-06-07,EMP001,Travel,Shell Service,334.13,
+2024-01-25,EMP009,Tools & Equipment,Amazon,1136.39,WO000305
+2024-06-20,EMP008,Tools & Equipment,Hotel,702.83,
+2024-03-21,EMP001,Tools & Equipment,Interstate Batteries,1001.79,
+2024-01-01,EMP004,Tools & Equipment,Local Garage,1469.78,
+2024-02-18,EMP007,Vehicle Maintenance,Premier Tools,240.48,WO000389
+2024-04-19,EMP008,Parts & Materials,NAPA Auto Parts,688.46,
+2024-04-25,EMP011,Travel,Premier Tools,1407.77,
+2024-02-24,EMP013,Tools & Equipment,Airline,210.25,WO000312
+2024-05-20,EMP001,Vehicle Maintenance,Airline,318.51,
+2024-02-11,EMP009,Vehicle Maintenance,Airline,1266.39,
+2024-06-05,EMP002,Travel,Interstate Batteries,790.63,WO000602
+2024-02-20,EMP014,Tolls & Parking,Interstate Batteries,1246.89,
+2024-05-04,EMP004,Training,Airline,510.76,
+2024-03-20,EMP002,Tolls & Parking,NAPA Auto Parts,147.4,
+2024-03-02,EMP009,Vehicle Maintenance,Parking Co.,530.46,
+2024-02-26,EMP007,Parts & Materials,Premier Tools,169.04,
+2024-04-10,EMP014,Vehicle Maintenance,TruckPro,450.18,
+2024-02-25,EMP012,Travel,Shell Service,1001.1,
+2024-04-14,EMP009,Parts & Materials,TruckPro,1141.06,
+2024-06-03,EMP011,Parts & Materials,Shell Service,781.32,
+2024-03-23,EMP002,Parts & Materials,Amazon,998.41,
+2024-03-21,EMP004,Vehicle Maintenance,Interstate Batteries,845.14,
+2024-02-16,EMP006,Parts & Materials,Premier Tools,1357.7,
+2024-02-16,EMP007,Parts & Materials,Premier Tools,686.38,
+2024-04-11,EMP014,Parts & Materials,Shell Service,435.71,
+2024-03-28,EMP009,Parts & Materials,NAPA Auto Parts,979.76,
+2024-01-31,EMP002,Parts & Materials,TruckPro,301.09,
+2024-03-13,EMP010,Training,Parking Co.,1442.41,WO000307
+2024-04-15,EMP001,Parts & Materials,Premier Tools,658.41,WO000501
+2024-04-06,EMP002,Vehicle Maintenance,Local Garage,393.81,
+2024-04-20,EMP011,Travel,Shell Service,949.43,
+2024-02-22,EMP005,Office Supplies,Parking Co.,569.58,
+2024-01-24,EMP007,Parts & Materials,NAPA Auto Parts,403.93,WO000587
+2024-04-28,EMP005,Tools & Equipment,Hotel,1158.69,
+2024-05-21,EMP004,Tools & Equipment,TruckPro,670.45,
+2024-04-24,EMP013,Tolls & Parking,TruckPro,1468.57,
+2024-02-05,EMP010,Parts & Materials,Premier Tools,634.52,WO000821
+2024-06-22,EMP009,Parts & Materials,Interstate Batteries,1371.73,
+2024-05-29,EMP009,Tolls & Parking,Shell Service,964.35,WO000374
+2024-02-12,EMP005,Vehicle Maintenance,Local Garage,947.92,
+2024-06-13,EMP002,Vehicle Maintenance,Parking Co.,543.29,
+2024-05-05,EMP004,Travel,TruckPro,512.45,
+2024-02-01,EMP003,Parts & Materials,Interstate Batteries,953.57,
+2024-05-30,EMP006,Travel,Premier Tools,215.46,
+2024-04-05,EMP007,Vehicle Maintenance,Interstate Batteries,1468.52,
+2024-04-13,EMP002,Vehicle Maintenance,Airline,1180.67,
+2024-01-17,EMP009,Training,Shell Service,1204.76,
+2024-03-11,EMP004,Travel,Airline,1189.25,
+2024-01-04,EMP004,Parts & Materials,Hotel,910.7,
+2024-01-05,EMP007,Tolls & Parking,Premier Tools,608.93,
+2024-02-08,EMP004,Parts & Materials,Hotel,1172.25,WO000793
+2024-02-29,EMP003,Parts & Materials,TruckPro,1393.63,
+2024-05-28,EMP004,Parts & Materials,Premier Tools,1447.03,
+2024-01-10,EMP002,Training,Hotel,260.19,
+2024-02-24,EMP005,Tolls & Parking,Hotel,641.83,
+2024-01-28,EMP005,Vehicle Maintenance,Interstate Batteries,702.78,WO000692
+2024-03-24,EMP005,Parts & Materials,NAPA Auto Parts,484.05,
+2024-06-06,EMP002,Parts & Materials,Amazon,504.4,
+2024-04-04,EMP014,Parts & Materials,Shell Service,206.89,
+2024-05-20,EMP008,Parts & Materials,Airline,1027.97,
+2024-01-15,EMP001,Vehicle Maintenance,Parking Co.,1417.42,
+2024-04-02,EMP006,Vehicle Maintenance,TruckPro,924.77,
+2024-01-01,EMP012,Tools & Equipment,NAPA Auto Parts,906.49,
+2024-06-23,EMP013,Tools & Equipment,Amazon,1352.46,
+2024-03-26,EMP008,Parts & Materials,TruckPro,1471.01,
+2024-02-29,EMP011,Vehicle Maintenance,Airline,1063.13,WO000842
+2024-03-30,EMP009,Office Supplies,Amazon,162.12,
+2024-04-10,EMP008,Tolls & Parking,Hotel,138.61,
+2024-01-21,EMP005,Office Supplies,Airline,634.66,WO000143
+2024-04-30,EMP014,Travel,Hotel,1220.81,
+2024-01-15,EMP001,Tolls & Parking,Parking Co.,367.8,WO000344
+2024-05-22,EMP006,Vehicle Maintenance,Parking Co.,368.23,WO000837
+2024-01-11,EMP008,Parts & Materials,Shell Service,797.02,WO000145
+2024-06-20,EMP011,Parts & Materials,Shell Service,1354.01,
+2024-03-15,EMP002,Travel,Shell Service,1120.55,WO000563
+2024-02-18,EMP002,Travel,Shell Service,822.35,
+2024-03-05,EMP005,Parts & Materials,TruckPro,878.19,WO000581
+2024-04-01,EMP009,Parts & Materials,Hotel,1149.11,
+2024-01-19,EMP004,Tools & Equipment,Shell Service,339.22,
+2024-02-16,EMP007,Parts & Materials,Airline,136.07,
+2024-03-24,EMP009,Parts & Materials,Interstate Batteries,702.35,
+2024-04-18,EMP007,Vehicle Maintenance,TruckPro,710.23,
+2024-05-29,EMP004,Parts & Materials,Hotel,1354.29,
+2024-01-20,EMP002,Tolls & Parking,Local Garage,1341.04,
+2024-04-24,EMP005,Tolls & Parking,Parking Co.,1482.06,
+2024-02-10,EMP005,Parts & Materials,Shell Service,418.99,
+2024-02-09,EMP009,Parts & Materials,Hotel,704.92,
+2024-01-24,EMP005,Vehicle Maintenance,Premier Tools,1226.91,WO000553
+2024-01-16,EMP007,Vehicle Maintenance,Interstate Batteries,1481.53,WO000667
+2024-06-22,EMP008,Vehicle Maintenance,Local Garage,853.49,
+2024-04-09,EMP003,Training,Airline,123.21,
+2024-02-26,EMP002,Vehicle Maintenance,Interstate Batteries,1204.81,
+2024-06-06,EMP004,Vehicle Maintenance,Amazon,640.68,
+2024-04-05,EMP007,Tolls & Parking,NAPA Auto Parts,708.34,WO000634
+2024-03-07,EMP013,Parts & Materials,Shell Service,728.39,WO000781
+2024-02-23,EMP009,Tools & Equipment,TruckPro,1207.47,
+2024-05-30,EMP005,Vehicle Maintenance,Hotel,861.74,
+2024-02-01,EMP007,Parts & Materials,Shell Service,1421.81,WO000582
+2024-03-23,EMP009,Training,Premier Tools,1330.63,WO000606
+2024-02-06,EMP010,Parts & Materials,Shell Service,1482.83,
+2024-04-11,EMP006,Parts & Materials,Parking Co.,317.26,
+2024-05-20,EMP014,Vehicle Maintenance,Airline,562.92,
+2024-01-02,EMP006,Vehicle Maintenance,Shell Service,1467.55,
+2024-04-23,EMP005,Vehicle Maintenance,Local Garage,218.12,WO000538
+2024-04-12,EMP006,Parts & Materials,NAPA Auto Parts,782.02,
+2024-02-08,EMP005,Vehicle Maintenance,Parking Co.,1299.37,
+2024-06-08,EMP004,Vehicle Maintenance,Amazon,1372.47,
+2024-05-07,EMP011,Training,TruckPro,643.24,WO000442
+2024-02-01,EMP004,Parts & Materials,TruckPro,1398.6,
+2024-05-22,EMP008,Tools & Equipment,TruckPro,1463.09,
+2024-04-23,EMP001,Parts & Materials,Shell Service,950.18,
+2024-02-26,EMP002,Tolls & Parking,TruckPro,590.52,
+2024-02-18,EMP007,Office Supplies,Airline,786.44,
+2024-02-05,EMP006,Vehicle Maintenance,Parking Co.,982.71,
+2024-01-13,EMP003,Parts & Materials,Parking Co.,512.63,
+2024-01-08,EMP007,Parts & Materials,Parking Co.,591.44,WO000777
+2024-02-11,EMP004,Training,Hotel,747.07,WO000330
+2024-06-19,EMP006,Vehicle Maintenance,Airline,1142.39,WO000027
+2024-02-17,EMP008,Parts & Materials,Airline,511.14,
+2024-04-06,EMP009,Vehicle Maintenance,Premier Tools,1427.88,
+2024-01-13,EMP010,Travel,Parking Co.,1166.29,
+2024-02-24,EMP006,Vehicle Maintenance,Shell Service,266.39,
+2024-01-06,EMP002,Tools & Equipment,Airline,976.47,
+2024-04-07,EMP013,Office Supplies,Hotel,975.09,
+2024-04-03,EMP003,Parts & Materials,Shell Service,934.56,
+2024-04-21,EMP005,Tools & Equipment,Shell Service,980.41,
+2024-03-14,EMP002,Travel,Interstate Batteries,982.44,WO000668
+2024-03-10,EMP011,Tolls & Parking,Airline,911.18,
+2024-02-23,EMP012,Tools & Equipment,Airline,189.06,
+2024-04-03,EMP008,Tolls & Parking,Premier Tools,1163.81,WO000781
+2024-04-04,EMP002,Office Supplies,Interstate Batteries,396.43,
+2024-04-25,EMP001,Parts & Materials,Shell Service,381.62,
+2024-05-28,EMP005,Vehicle Maintenance,Shell Service,595.09,WO000039
+2024-05-03,EMP009,Parts & Materials,Premier Tools,305.48,WO000405
+2024-01-03,EMP005,Parts & Materials,NAPA Auto Parts,953.73,
+2024-01-24,EMP012,Vehicle Maintenance,Local Garage,42.01,
+2024-06-06,EMP011,Travel,Interstate Batteries,511.28,
+2024-06-25,EMP014,Vehicle Maintenance,Parking Co.,139.19,WO000601
+2024-03-29,EMP009,Tools & Equipment,TruckPro,837.25,WO000244
+2024-04-25,EMP006,Parts & Materials,Premier Tools,836.05,
+2024-04-19,EMP001,Parts & Materials,Premier Tools,219.9,
+2024-01-15,EMP013,Tolls & Parking,Airline,765.03,WO000616
+2024-03-09,EMP013,Travel,Interstate Batteries,84.61,WO000282
+2024-06-16,EMP005,Travel,TruckPro,1255.61,
+2024-06-15,EMP012,Travel,TruckPro,850.85,
+2024-03-30,EMP004,Office Supplies,Premier Tools,392.71,
+2024-04-02,EMP008,Vehicle Maintenance,Parking Co.,1167.92,
+2024-02-28,EMP008,Travel,Hotel,1111.69,
+2024-06-23,EMP008,Travel,Airline,1397.82,
+2024-04-09,EMP008,Training,Amazon,202.6,WO000707
+2024-03-16,EMP010,Travel,Local Garage,1405.36,
+2024-04-27,EMP006,Vehicle Maintenance,Local Garage,498.81,WO000773
+2024-05-31,EMP002,Tolls & Parking,Amazon,1083.94,
+2024-05-06,EMP001,Parts & Materials,Premier Tools,464.78,
+2024-02-25,EMP006,Parts & Materials,Parking Co.,814.66,
+2024-03-28,EMP012,Training,Hotel,26.04,WO000237
+2024-03-16,EMP001,Tolls & Parking,Premier Tools,80.98,WO000131
+2024-01-20,EMP008,Parts & Materials,Hotel,1499.15,
+2024-02-19,EMP012,Parts & Materials,Premier Tools,460.8,
+2024-03-14,EMP011,Parts & Materials,Amazon,189.33,
+2024-03-12,EMP009,Parts & Materials,Amazon,270.59,WO000546
+2024-06-26,EMP003,Tolls & Parking,NAPA Auto Parts,1068.01,
+2024-03-25,EMP008,Office Supplies,Shell Service,1313.28,
+2024-05-07,EMP003,Travel,NAPA Auto Parts,1193.21,
+2024-04-21,EMP013,Vehicle Maintenance,TruckPro,197.77,
+2024-03-02,EMP006,Vehicle Maintenance,Hotel,1451.47,
+2024-06-30,EMP004,Tolls & Parking,NAPA Auto Parts,707.24,WO000099
+2024-04-24,EMP011,Parts & Materials,Parking Co.,349.98,
+2024-02-10,EMP009,Office Supplies,Amazon,1114.16,
+2024-05-07,EMP008,Tools & Equipment,Shell Service,1034.71,WO000204
+2024-02-14,EMP002,Tools & Equipment,Interstate Batteries,855.88,
+2024-06-08,EMP009,Vehicle Maintenance,Local Garage,1147.85,
+2024-05-01,EMP006,Parts & Materials,NAPA Auto Parts,1392.3,WO000036
+2024-02-21,EMP010,Parts & Materials,Parking Co.,1022.46,
+2024-03-19,EMP008,Tools & Equipment,Amazon,1443.67,WO000016
+2024-04-17,EMP003,Vehicle Maintenance,NAPA Auto Parts,677.15,
+2024-03-22,EMP006,Parts & Materials,Interstate Batteries,632.05,WO000653
+2024-01-29,EMP009,Parts & Materials,Airline,1455.18,
+2024-03-12,EMP001,Vehicle Maintenance,Hotel,1160.66,
+2024-01-09,EMP001,Parts & Materials,Airline,1246.28,
+2024-04-24,EMP001,Tools & Equipment,NAPA Auto Parts,1242.28,
+2024-02-14,EMP012,Parts & Materials,Local Garage,1165.2,
+2024-06-03,EMP010,Tolls & Parking,Interstate Batteries,556.59,
+2024-06-03,EMP011,Parts & Materials,NAPA Auto Parts,46.01,
+2024-02-12,EMP011,Travel,TruckPro,177.13,WO000576
+2024-03-14,EMP004,Vehicle Maintenance,TruckPro,988.29,
+2024-02-02,EMP002,Vehicle Maintenance,Shell Service,426.46,
+2024-04-04,EMP010,Travel,Shell Service,529.95,WO000484
+2024-04-01,EMP008,Vehicle Maintenance,Interstate Batteries,1009.45,
+2024-02-27,EMP007,Travel,TruckPro,97.48,WO000602
+2024-05-26,EMP012,Vehicle Maintenance,Amazon,54.89,
+2024-01-14,EMP005,Parts & Materials,TruckPro,1290.01,
+2024-03-12,EMP002,Office Supplies,Interstate Batteries,394.14,WO000319
+2024-05-03,EMP010,Parts & Materials,Interstate Batteries,1213.05,
+2024-01-11,EMP014,Vehicle Maintenance,Premier Tools,930.49,
+2024-02-08,EMP004,Tools & Equipment,Premier Tools,1498.83,
+2024-01-07,EMP001,Parts & Materials,Shell Service,1401.06,
+2024-03-19,EMP007,Parts & Materials,Interstate Batteries,401.55,
+2024-03-12,EMP002,Parts & Materials,Airline,379.06,
+2024-03-18,EMP008,Tools & Equipment,Local Garage,46.37,WO000685
+2024-05-28,EMP006,Tolls & Parking,Local Garage,1413.05,
+2024-03-23,EMP010,Training,Premier Tools,1499.05,
+2024-02-03,EMP001,Parts & Materials,Local Garage,1102.61,
+2024-01-13,EMP003,Tools & Equipment,Airline,1018.62,
+2024-05-08,EMP007,Parts & Materials,TruckPro,979.38,
+2024-04-28,EMP010,Parts & Materials,Local Garage,1282.71,WO000592
+2024-02-08,EMP006,Travel,Airline,1355.55,
+2024-06-30,EMP012,Parts & Materials,Airline,1499.87,WO000426
+2024-04-24,EMP006,Travel,TruckPro,288.39,
+2024-02-19,EMP004,Training,TruckPro,1467.86,
+2024-04-30,EMP006,Parts & Materials,Hotel,1377.24,
+2024-04-01,EMP014,Training,Interstate Batteries,576.76,
+2024-02-15,EMP008,Training,Local Garage,1301.65,
+2024-02-28,EMP011,Parts & Materials,Hotel,1193.21,
+2024-05-22,EMP013,Office Supplies,Premier Tools,1153.08,
+2024-02-08,EMP005,Vehicle Maintenance,Interstate Batteries,135.39,
+2024-04-29,EMP002,Travel,Hotel,1019.2,
+2024-06-28,EMP006,Vehicle Maintenance,Interstate Batteries,574.78,
+2024-06-29,EMP001,Office Supplies,Premier Tools,1477.99,WO000808
+2024-03-12,EMP014,Parts & Materials,Hotel,175.2,
+2024-01-02,EMP006,Vehicle Maintenance,Local Garage,1169.66,WO000130
+2024-02-23,EMP003,Vehicle Maintenance,Shell Service,1278.17,
+2024-02-12,EMP004,Vehicle Maintenance,NAPA Auto Parts,1469.96,
+2024-01-24,EMP009,Parts & Materials,Hotel,1263.72,WO000220
+2024-04-08,EMP007,Parts & Materials,NAPA Auto Parts,200.56,
+2024-04-02,EMP014,Parts & Materials,Hotel,726.06,WO000660
+2024-03-05,EMP008,Parts & Materials,Shell Service,859.06,
+2024-04-30,EMP003,Parts & Materials,TruckPro,1061.46,WO000032
+2024-01-02,EMP001,Parts & Materials,Amazon,1040.41,WO000152
+2024-05-09,EMP009,Tools & Equipment,Amazon,904.33,
+2024-01-27,EMP008,Parts & Materials,Hotel,1108.22,
+2024-05-23,EMP005,Tolls & Parking,Parking Co.,139.37,
+2024-05-30,EMP008,Tools & Equipment,NAPA Auto Parts,835.84,
+2024-01-15,EMP007,Tools & Equipment,Parking Co.,1446.43,
+2024-04-14,EMP008,Parts & Materials,Shell Service,207.95,WO000882
+2024-06-06,EMP010,Tolls & Parking,NAPA Auto Parts,539.82,WO000569
+2024-01-04,EMP001,Parts & Materials,Parking Co.,1401.1,
+2024-02-13,EMP008,Vehicle Maintenance,NAPA Auto Parts,790.75,WO000358
+2024-06-06,EMP003,Parts & Materials,Shell Service,416.32,WO000003
+2024-04-20,EMP002,Parts & Materials,NAPA Auto Parts,1417.3,WO000277
+2024-01-07,EMP014,Parts & Materials,Shell Service,711.78,
+2024-02-29,EMP001,Parts & Materials,Local Garage,446.8,
+2024-01-17,EMP014,Tolls & Parking,Local Garage,991.97,
+2024-05-07,EMP014,Vehicle Maintenance,Airline,1439.36,
+2024-04-14,EMP007,Tools & Equipment,Premier Tools,233.87,
+2024-01-28,EMP014,Parts & Materials,Hotel,458.28,
+2024-02-24,EMP012,Tolls & Parking,Premier Tools,1058.68,
+2024-03-28,EMP007,Travel,Shell Service,38.37,
+2024-06-10,EMP001,Parts & Materials,Local Garage,905.45,WO000419
+2024-01-20,EMP003,Tools & Equipment,Premier Tools,226.38,
+2024-05-14,EMP003,Parts & Materials,Parking Co.,525.68,
+2024-06-28,EMP008,Vehicle Maintenance,Local Garage,1099.23,WO000296
+2024-04-07,EMP008,Tools & Equipment,Premier Tools,114.99,WO000613
+2024-01-09,EMP006,Tools & Equipment,NAPA Auto Parts,1234.95,
+2024-02-20,EMP001,Parts & Materials,TruckPro,1390.55,
+2024-04-01,EMP010,Parts & Materials,Local Garage,283.08,
+2024-03-03,EMP012,Parts & Materials,Shell Service,143.72,
+2024-02-18,EMP004,Parts & Materials,NAPA Auto Parts,859.14,WO000482
+2024-04-28,EMP013,Parts & Materials,Shell Service,1148.6,
+2024-01-04,EMP005,Tools & Equipment,Parking Co.,1315.32,
+2024-03-12,EMP009,Parts & Materials,Interstate Batteries,1278.32,
+2024-04-01,EMP008,Vehicle Maintenance,Parking Co.,515.67,
+2024-06-21,EMP001,Training,Interstate Batteries,702.59,
+2024-05-05,EMP001,Tools & Equipment,Hotel,724.19,
+2024-01-26,EMP005,Tools & Equipment,Hotel,339.99,WO000655
+2024-04-16,EMP005,Parts & Materials,Shell Service,332.85,
+2024-06-14,EMP002,Tolls & Parking,Airline,329.71,
+2024-05-04,EMP002,Vehicle Maintenance,Premier Tools,1436.62,
+2024-01-29,EMP001,Parts & Materials,Premier Tools,1362.15,
+2024-04-07,EMP004,Tools & Equipment,Interstate Batteries,765.73,
+2024-04-16,EMP003,Tolls & Parking,Shell Service,943.03,
+2024-05-28,EMP005,Tolls & Parking,Amazon,38.4,
+2024-01-03,EMP006,Tools & Equipment,Shell Service,629.05,
+2024-06-05,EMP007,Parts & Materials,Hotel,954.69,
+2024-06-05,EMP002,Vehicle Maintenance,Parking Co.,162.7,
+2024-03-03,EMP010,Vehicle Maintenance,NAPA Auto Parts,660.58,
+2024-05-24,EMP005,Travel,TruckPro,1486.21,WO000229
+2024-03-08,EMP014,Tolls & Parking,Airline,342.24,
+2024-03-12,EMP007,Training,TruckPro,964.45,
+2024-01-23,EMP007,Travel,NAPA Auto Parts,660.42,WO000805
+2024-04-21,EMP007,Vehicle Maintenance,Amazon,1214.84,
+2024-02-15,EMP006,Travel,Local Garage,1442.98,
+2024-03-12,EMP001,Parts & Materials,Parking Co.,1147.1,
+2024-02-21,EMP001,Travel,Local Garage,363.52,
+2024-04-26,EMP009,Office Supplies,TruckPro,1026.73,WO000246
+2024-01-14,EMP007,Parts & Materials,Interstate Batteries,351.62,WO000732
+2024-02-28,EMP014,Vehicle Maintenance,Amazon,471.76,
+2024-06-16,EMP010,Parts & Materials,Parking Co.,1178.76,
+2024-06-07,EMP005,Travel,Amazon,1211.73,
+2024-06-22,EMP004,Vehicle Maintenance,Parking Co.,646.27,
+2024-03-02,EMP003,Vehicle Maintenance,Local Garage,181.5,WO000582
+2024-01-17,EMP001,Parts & Materials,Premier Tools,1060.31,
+2024-01-03,EMP013,Office Supplies,Premier Tools,96.37,WO000176
+2024-06-08,EMP002,Parts & Materials,TruckPro,1370.77,
+2024-01-10,EMP013,Tools & Equipment,Local Garage,743.97,
+2024-06-24,EMP001,Tools & Equipment,Premier Tools,1232.46,
+2024-03-14,EMP011,Vehicle Maintenance,Airline,517,
+2024-01-13,EMP010,Tolls & Parking,Shell Service,610.46,
+2024-03-04,EMP001,Tolls & Parking,Shell Service,522.04,
+2024-05-27,EMP013,Office Supplies,NAPA Auto Parts,357.41,WO000344
+2024-02-05,EMP005,Tools & Equipment,Premier Tools,1448.14,
+2024-05-30,EMP009,Parts & Materials,Parking Co.,545.69,
+2024-01-01,EMP001,Tolls & Parking,Shell Service,885.35,
+2024-01-05,EMP002,Vehicle Maintenance,Parking Co.,806.05,
+2024-02-19,EMP001,Parts & Materials,Premier Tools,874.38,
+2024-05-31,EMP003,Parts & Materials,Shell Service,667.18,WO000140
+2024-05-06,EMP014,Office Supplies,Amazon,1211.28,
+2024-03-31,EMP014,Tools & Equipment,Shell Service,66.59,
+2024-06-21,EMP008,Office Supplies,Parking Co.,1359.23,WO000632
+2024-03-17,EMP011,Tolls & Parking,Premier Tools,135.43,
+2024-02-22,EMP013,Vehicle Maintenance,TruckPro,1247.42,
+2024-06-05,EMP009,Office Supplies,Shell Service,1346.64,
+2024-04-22,EMP003,Tolls & Parking,TruckPro,863.1,
+2024-05-05,EMP005,Parts & Materials,Airline,1032.14,
+2024-02-19,EMP004,Training,Local Garage,25.83,WO000129
+2024-06-02,EMP008,Vehicle Maintenance,Shell Service,346.11,
+2024-02-15,EMP014,Parts & Materials,Interstate Batteries,973.71,
+2024-02-25,EMP008,Office Supplies,NAPA Auto Parts,53.16,
+2024-06-16,EMP013,Tools & Equipment,Amazon,858.06,
+2024-06-10,EMP011,Parts & Materials,Parking Co.,1462.53,
+2024-01-13,EMP006,Parts & Materials,NAPA Auto Parts,278.78,
+2024-05-30,EMP009,Parts & Materials,TruckPro,669.19,
+2024-03-18,EMP012,Tolls & Parking,Parking Co.,1089.28,
+2024-05-28,EMP013,Training,Amazon,1489.47,
+2024-05-27,EMP002,Travel,Airline,695.91,
+2024-06-25,EMP001,Parts & Materials,NAPA Auto Parts,431.38,
+2024-06-22,EMP002,Vehicle Maintenance,Parking Co.,588.18,
+2024-04-01,EMP007,Tolls & Parking,TruckPro,911.13,
+2024-05-29,EMP003,Vehicle Maintenance,TruckPro,449.28,
+2024-02-28,EMP012,Parts & Materials,TruckPro,807.67,WO000663
+2024-01-08,EMP002,Tolls & Parking,Hotel,1336.62,
+2024-04-16,EMP009,Travel,Interstate Batteries,320,
+2024-06-02,EMP004,Parts & Materials,TruckPro,1066.63,
+2024-01-11,EMP001,Tolls & Parking,TruckPro,954.27,
+2024-05-02,EMP002,Tolls & Parking,Local Garage,1430.93,
+2024-02-08,EMP007,Parts & Materials,Parking Co.,1255.37,
+2024-03-06,EMP005,Vehicle Maintenance,Local Garage,1030.81,
+2024-02-21,EMP007,Tolls & Parking,Amazon,1457.93,
+2024-05-06,EMP012,Training,NAPA Auto Parts,221.11,
+2024-05-26,EMP006,Vehicle Maintenance,Premier Tools,1415.63,WO000182
+2024-01-11,EMP003,Vehicle Maintenance,Hotel,147.83,
+2024-03-04,EMP006,Travel,Hotel,1181.47,
+2024-06-11,EMP006,Vehicle Maintenance,Local Garage,862.98,WO000164
+2024-03-20,EMP002,Training,TruckPro,1358.93,
+2024-03-10,EMP007,Vehicle Maintenance,Premier Tools,911.44,WO000443
+2024-05-05,EMP006,Parts & Materials,Parking Co.,149.4,
+2024-03-11,EMP012,Parts & Materials,Hotel,1002.35,
+2024-04-01,EMP005,Parts & Materials,Hotel,1135.83,
+2024-02-14,EMP006,Tools & Equipment,Airline,514.61,
+2024-03-23,EMP005,Travel,NAPA Auto Parts,764.38,
+2024-04-08,EMP001,Vehicle Maintenance,Hotel,1220.74,
+2024-06-25,EMP012,Parts & Materials,TruckPro,1437.98,WO000651
+2024-06-24,EMP010,Tools & Equipment,Interstate Batteries,1034.87,WO000821
+2024-03-05,EMP012,Travel,Shell Service,170.57,
+2024-03-04,EMP004,Vehicle Maintenance,Local Garage,514.54,
+2024-05-10,EMP006,Tolls & Parking,Hotel,401.84,
+2024-03-26,EMP011,Parts & Materials,Shell Service,961.15,WO000415
+2024-04-05,EMP004,Vehicle Maintenance,Airline,1271.07,WO000123
+2024-03-10,EMP002,Vehicle Maintenance,Amazon,860.54,
+2024-02-26,EMP005,Tolls & Parking,Amazon,358.66,
+2024-06-02,EMP007,Training,Premier Tools,1446.77,
+2024-06-22,EMP011,Parts & Materials,Hotel,982.87,WO000045
+2024-02-02,EMP002,Parts & Materials,Premier Tools,436.36,
+2024-03-02,EMP006,Tools & Equipment,Airline,429.47,
+2024-03-21,EMP003,Parts & Materials,NAPA Auto Parts,1049.36,WO000520
+2024-03-24,EMP005,Parts & Materials,TruckPro,905.7,WO000528
+2024-02-19,EMP008,Parts & Materials,Shell Service,531.17,
+2024-04-04,EMP014,Travel,TruckPro,457.44,
+2024-03-25,EMP003,Tolls & Parking,Airline,449.6,
+2024-05-06,EMP001,Parts & Materials,Local Garage,925.29,
+2024-05-12,EMP013,Training,Hotel,998.13,
+2024-03-08,EMP011,Tolls & Parking,Premier Tools,1256.03,
+2024-01-04,EMP008,Travel,Airline,1261.75,
+2024-02-17,EMP009,Vehicle Maintenance,Parking Co.,911.17,
+2024-01-01,EMP012,Tolls & Parking,NAPA Auto Parts,608.26,
+2024-01-13,EMP007,Vehicle Maintenance,Shell Service,797.02,WO000754
+2024-05-06,EMP013,Training,Shell Service,214.66,
+2024-06-26,EMP009,Parts & Materials,Airline,951.27,
+2024-05-24,EMP014,Office Supplies,Amazon,349.12,
+2024-03-01,EMP005,Tools & Equipment,Amazon,955.38,
+2024-04-27,EMP002,Tolls & Parking,Amazon,1071.09,
+2024-06-07,EMP003,Vehicle Maintenance,Hotel,635.46,
+2024-06-27,EMP007,Parts & Materials,Local Garage,175.27,WO000620
+2024-04-19,EMP005,Tolls & Parking,Local Garage,792.1,
+2024-04-12,EMP013,Parts & Materials,TruckPro,688.38,WO000409
+2024-03-21,EMP011,Vehicle Maintenance,NAPA Auto Parts,1046.97,
+2024-02-15,EMP013,Office Supplies,Parking Co.,816.92,WO000285
+2024-05-18,EMP014,Parts & Materials,Shell Service,74.46,
+2024-05-26,EMP013,Parts & Materials,TruckPro,1125.76,
+2024-02-25,EMP008,Parts & Materials,Parking Co.,130.65,
+2024-03-04,EMP008,Parts & Materials,Parking Co.,536.89,
+2024-03-20,EMP007,Parts & Materials,NAPA Auto Parts,623.07,WO000621
+2024-06-12,EMP001,Tolls & Parking,Hotel,1124.8,WO000180
+2024-03-10,EMP005,Parts & Materials,Amazon,754.47,
+2024-06-11,EMP004,Travel,Local Garage,904.35,
+2024-04-10,EMP002,Tolls & Parking,Local Garage,748.29,
+2024-05-27,EMP013,Parts & Materials,Parking Co.,601.71,WO000427
+2024-03-04,EMP007,Tools & Equipment,Premier Tools,634.22,
+2024-05-23,EMP009,Training,Shell Service,1234.78,WO000527
+2024-01-02,EMP010,Vehicle Maintenance,Parking Co.,294.99,
+2024-04-07,EMP014,Vehicle Maintenance,Shell Service,529.03,
+2024-01-10,EMP007,Tools & Equipment,Shell Service,333.32,WO000318
+2024-02-18,EMP003,Parts & Materials,NAPA Auto Parts,565.35,

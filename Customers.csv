@@ -1,0 +1,25 @@
+CustomerID,CustomerName,Region,Industry
+CUST001,ApexTransit Transport,West,3PL
+CUST002,OmegaMove Supply Co.,North,Manufacturing
+CUST003,Magneto Freight,West,Manufacturing
+CUST004,IronPeak Haulage,North,3PL
+CUST005,TrueMotion Logistics,North,Carrier
+CUST006,RoadMax Haulage,West,3PL
+CUST007,TrueMotion Carriers,East,Retail
+CUST008,RoadMax Supply Co.,South,3PL
+CUST009,BrightLogix Distribution,West,Retail
+CUST010,RedOak Supply Co.,North,Retail
+CUST011,SkyHaul Supply Co.,East,Manufacturing
+CUST012,BrightLogix Haulage,South,Carrier
+CUST013,CoreHaul Transport,East,E-commerce
+CUST014,SwiftCargo Carriers,East,Manufacturing
+CUST015,UrbanCartage Transport,North,3PL
+CUST016,GreenFleet Freight,East,E-commerce
+CUST017,CobaltFleet Carriers,South,E-commerce
+CUST018,RedOak Logistics,West,E-commerce
+CUST019,WestBridge Transport,East,Manufacturing
+CUST020,RapidRoute Haulage,North,Manufacturing
+CUST021,BlueRiver Freight,South,3PL
+CUST022,SwiftCargo Services,East,Manufacturing
+CUST023,CoreHaul Carriers,East,Manufacturing
+CUST024,BlueRiver Carriers,West,E-commerce

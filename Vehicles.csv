@@ -1,0 +1,17 @@
+VehicleID,VehicleType,PrimaryDriverID
+TRK001,Service Truck,EMP013
+TRK002,Service Truck,EMP001
+TRK003,Tow Truck,EMP003
+TRK004,Tow Truck,EMP012
+TRK005,Tow Truck,EMP004
+TRK006,Tow Truck,EMP011
+TRK007,Tow Truck,EMP010
+TRK008,Service Truck,EMP012
+TRK009,Tow Truck,EMP011
+TRK010,Service Truck,EMP012
+TRK011,Tow Truck,EMP010
+TRK012,Tow Truck,EMP013
+TRK013,Service Truck,EMP007
+TRK014,Tow Truck,EMP006
+TRK015,Tow Truck,EMP002
+TRK016,Service Truck,EMP012
